@@ -1,6 +1,6 @@
 use adventlib::*;
 
-fn process(filename: &str, verbose: bool) {
+fn process(filename: &str, include_rotated: bool, verbose: bool) {
     let lines = match read_file_lines(filename) {
         Err(err) => {
             println!("process failed: {:?}", err);
@@ -26,40 +26,69 @@ fn process(filename: &str, verbose: bool) {
 
         let mut num_squares = 0usize;
 
-        let num_rows = one_map.len();
-        let num_columns = one_map[0].len();
+        let num_rows = one_map.len() as isize;
+        let num_columns = one_map[0].len() as isize;
 
         for y in 0..(num_rows-1) {
             for x in 0..(num_columns-1) {
-                if one_map[y].as_bytes()[x] != b'#' {
+                if one_map[y as usize].as_bytes()[x as usize] != b'#' {
                     continue;
                 }
 
-                let num_rows_remaining = num_rows - y;
-                let num_columns_remaining = num_columns - x;
-                let max_square_size = num_rows_remaining.min(num_columns_remaining);
+                if verbose {
+                    println!("    {x},{y} has #");
+                }
 
-                for square_size in 2..=max_square_size {
-                    let x_test = x + square_size - 1;
-                    let y_test = y + square_size - 1;
+                let y_max = if include_rotated { num_columns } else { y + 1 };
+                for yy in y..y_max {
+                    for xx in (x+1)..num_columns {
+                        let x_diff = xx - x;
+                        let y_diff = yy - y;
 
-                    if one_map[y].as_bytes()[x_test] != b'#' {
-                        continue;
+                        let xxx = xx;
+                        let yyy = yy;
+                        if one_map[yyy as usize].as_bytes()[xxx as usize] != b'#' {
+                            continue;
+                        }
+
+                        if verbose {
+                            println!("    {xxx},{yyy} has #");
+                        }
+
+                        let xxx = xxx - y_diff;
+                        let yyy = yyy + x_diff;
+                        if xxx < 0 || xxx >= num_columns || 
+                            yyy < 0 || yyy >= num_rows ||
+                            one_map[yyy as usize].as_bytes()[xxx as usize] != b'#'
+                        {
+                            if verbose {
+                                println!("    {xxx},{yyy} does not have #, so there is no square here");
+                            }
+                            continue;
+                        }
+
+                        if verbose {
+                            println!("    {xxx},{yyy} has #");
+                        }
+
+                        let xxx = xxx - x_diff;
+                        let yyy = yyy - y_diff;
+                        if xxx < 0 || xxx >= num_columns || 
+                            yyy < 0 || yyy >= num_rows ||
+                            one_map[yyy as usize].as_bytes()[xxx as usize] != b'#'
+                        {
+                            if verbose {
+                                println!("    {xxx},{yyy} does not have #, so there is no square here");
+                            }
+                            continue;
+                        }
+
+                        if verbose {
+                            println!("    {xxx},{yyy} has #, so we found a square at {x},{y}");
+                        }
+
+                        num_squares += 1;
                     }
-
-                    if one_map[y_test].as_bytes()[x] != b'#' {
-                        continue;
-                    }
-
-                    if one_map[y_test].as_bytes()[x_test] != b'#' {
-                        continue;
-                    }
-
-                    if verbose {
-                        println!("    {x}, {y} has a size-{square_size} square, num_squares = {num_squares} + 1 = {}", num_squares + 1);
-                    }
-
-                    num_squares += 1;
                 }
             }
         }
@@ -69,6 +98,8 @@ fn process(filename: &str, verbose: bool) {
 }
 
 fn main() {
-    process("Examples.txt", true);
-    process("Input.txt", false);
+    process("Examples1.txt", false, true);
+    process("Input.txt", false, false);
+    process("Examples2.txt", true, true);
+    process("Input.txt", true, false);
 }

@@ -1,7 +1,7 @@
 use adventlib::*;
 
-fn process(filename: &str, verbose: bool) {
-    let lines = match read_file_lines(filename) {
+fn process(filename: &str, one_giant_barcode: bool, verbose: bool) {
+    let mut lines = match read_file_lines(filename) {
         Err(err) => {
             println!("process failed: {:?}", err);
             return;
@@ -9,8 +9,12 @@ fn process(filename: &str, verbose: bool) {
         Ok(val) => val
     };
 
-    println!("Processing contents of {}", filename);
+    if one_giant_barcode {
+        lines = vec![lines.concat()];
+    }
 
+    println!("Processing contents of {}", filename);
+    
     let mut total_num_instructions = 0usize;
     let mut saw_bytes = Vec::<u8>::with_capacity(16);
     for line in &lines {
@@ -62,6 +66,8 @@ fn process(filename: &str, verbose: bool) {
 }
 
 fn main() {
-    process("Example.txt", true);
-    process("Input.txt", false);
+    process("Example1.txt", false, true);
+    process("Input.txt", false, false);
+    process("Example2.txt", true, true);
+    process("Input.txt", true, false);
 }

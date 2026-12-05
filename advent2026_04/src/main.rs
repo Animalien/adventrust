@@ -16,7 +16,6 @@ fn process(filename: &str, one_giant_barcode: bool, verbose: bool) {
     println!("Processing contents of {}", filename);
     
     let mut total_num_instructions = 0usize;
-    let mut saw_bytes = Vec::<u8>::with_capacity(16);
     for line in &lines {
         if verbose {
             println!("  Processing line {line}");
@@ -27,18 +26,18 @@ fn process(filename: &str, one_giant_barcode: bool, verbose: bool) {
                 println!("    Testing num {num}");
             }
             for start_index in 0..num {
-                saw_bytes.clear();
+                let mut saw_byte = Option::<u8>::None;
                 let mut index = start_index;
                 while index < line.len() {
                     let line_byte = line.as_bytes()[index];
-                    if line_byte != b'?' && !saw_bytes.contains(&line_byte) {
-                        if !saw_bytes.is_empty() {
+                    if line_byte != b'?' && (saw_byte.is_none() || saw_byte.unwrap() != line_byte) {
+                        if saw_byte.is_some() {
                             if verbose {
-                                println!("      Found clashing bytes ('line_byte {}' vs saw_byte '{}') at index {index}, therefore num {num} is invalid", line_byte, *saw_bytes.last().unwrap() as char);
+                                println!("      Found clashing bytes ('line_byte {}' vs saw_byte '{}') at index {index}, therefore num {num} is invalid", line_byte, saw_byte.unwrap() as char);
                             }
                             continue 'num_loop;
                         }
-                        saw_bytes.push(line_byte);
+                        saw_byte = Some(line_byte);
                     }
 
                     index += num;

@@ -50,9 +50,6 @@ pub fn replace_ascii_chars(s: &mut String, replace_this: char, with_this: char) 
     }
 }
 
-// Note: This cannot be a true Rust Iterator, because "generic associated types" have not been fixed/finished in Rust
-//          But the way it works is exactly how I want it to work, and I'd rather not do backflips to force it into
-//          an actual Iterator structure (which would require the client code to maintain multiple separate pieces).
 pub struct ComboIterator {
     pub choices: usize,
     pub selections: usize,

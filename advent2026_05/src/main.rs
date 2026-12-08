@@ -1,4 +1,5 @@
 use std::collections::HashSet;
+use std::collections::VecDeque;
 use std::fs::read_to_string;
 
 use adventlib::*;
@@ -155,91 +156,42 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
     } else if let Strategy::DigitLimit(digit_limit) = strategy {
         let max_curr_display = 10usize.pow(digit_limit) - 1;
 
-        let mut button_sequence = vec![0usize];
-        let mut value_stack = vec![0usize];
-        let mut curr_display = 0usize;
-        apply_button_to_curr_display(&mut curr_display, &button_list[*button_sequence.last().unwrap()], &mut display_string_scratch);
-
-        fn print_curr_state(context: &str, button_text_list: &Vec<&str>, button_sequence: &Vec<usize>, value_stack: &Vec<usize>, curr_display: usize) {
-            print!("  buttons{context}: ");
-            for button_index in button_sequence {
-                print!("{}", button_text_list[*button_index]);
-            }
-            print!(", values in stack:");
-            for value in value_stack {
-                print!(" {}", value);
-            }
-            println!(", curr display = {curr_display}");
+        struct Node {
+            curr_display: usize,
+            next_button_index: usize,
         }
 
-        if verbose {
-            print_curr_state("", &button_text_list, &button_sequence, &value_stack, curr_display);
+        // prime the deque
+
+        let mut deque = VecDeque::<Node>::new();
+        for button_index in 0..button_list.len() {
+            deque.push_back(Node { curr_display: 0usize, next_button_index: button_index });
         }
 
-        let mut count = 0usize;
-        loop {
-            let prev_count = count;
-            let divisor = 10_000_000_usize;
-            count += 1;
-            if prev_count/divisor != count/divisor {
-                println!("count = {count}");
-            }
+        // iterate until deque is empty
 
-            if button_sequence.is_empty() {
-                break;
-            }
-            assert_eq!(button_sequence.len(), value_stack.len());
-
-            if curr_display > max_curr_display || (!value_stack.is_empty() && *value_stack.last().unwrap() == curr_display) {
-                assert!(!value_stack.is_empty());
-                
-                loop {
-                    let last_button_index = button_sequence.last_mut().unwrap();
-                    *last_button_index += 1;
-                    if *last_button_index < button_list.len() {
-                        curr_display = *value_stack.last().unwrap();
-                        apply_button_to_curr_display(&mut curr_display, &button_list[*last_button_index], &mut display_string_scratch);
-                        if verbose {
-                            print_curr_state(" after incrementing", &button_text_list, &button_sequence, &value_stack, curr_display);
-                        }
-                        break;
-                    } else {
-                        curr_display = value_stack.pop().unwrap();
-                        button_sequence.pop();
-
-                        if button_sequence.is_empty() {
-                            break;
-                        }
-
-                        if verbose {
-                            print_curr_state(" after popping", &button_text_list, &button_sequence, &value_stack, curr_display);
-                        }
-                    }
-                }
-            } else {
-                if num_set.insert(curr_display) {
-                    if verbose {
-                        println!("  added {curr_display} to set!  total = {} + {} = {}", total_numbers, curr_display, total_numbers + curr_display);
-                    }
-
-                    total_numbers += curr_display;
-                }
-                button_sequence.push(0);
-                value_stack.push(curr_display);
-                apply_button_to_curr_display(&mut curr_display, &button_list[0], &mut display_string_scratch);
-                if verbose {
-                    print_curr_state(" after pushing", &button_text_list, &button_sequence, &value_stack, curr_display);
+        while !deque.is_empty() {
+            let node = deque.pop_front().unwrap();
+            let mut curr_display = node.curr_display;
+            apply_button_to_curr_display(&mut curr_display, &button_list[node.next_button_index], &mut display_string_scratch);
+            
+            if curr_display <= max_curr_display && num_set.insert(curr_display) {
+                for button_index in 0..button_list.len() {
+                    deque.push_back(Node { curr_display, next_button_index: button_index });
                 }
             }
         }
     }
 
+    for value in num_set {
+        total_numbers += value;
+    }
     println!("  Total = {total_numbers}");
 }
 
 fn main() {
-    //process("Example.txt", Strategy::ButtonSequenceLimit(3), true);
+    process("Example.txt", Strategy::ButtonSequenceLimit(3), true);
     process("Input.txt", Strategy::ButtonSequenceLimit(3), false);
-    process("Example.txt", Strategy::DigitLimit(4), false); //true);
-    //process("Input.txt", Strategy::DigitLimit(4), false);
+    process("Example.txt", Strategy::DigitLimit(4), false);
+    process("Input.txt", Strategy::DigitLimit(4), false);
 }

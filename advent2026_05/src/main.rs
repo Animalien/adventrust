@@ -1,3 +1,4 @@
+use arrayvec::ArrayVec;
 use std::collections::HashSet;
 use std::collections::VecDeque;
 use std::fs::read_to_string;
@@ -48,7 +49,112 @@ fn apply_button_to_curr_display(curr_display: &mut usize, button: &Button, displ
             *curr_display /= 10;
         },
     }
-    
+}
+
+type PossibleNumsArray = ArrayVec<usize, 32>;
+
+fn reverse_apply_button_to_curr_display(curr_display: usize, max_value: usize, button: &Button, display_string_scratch: &mut String, indices_scratch: &mut Vec<usize>, possible_nums: &mut PossibleNumsArray, any_went_to_zero: &mut bool) {
+    *any_went_to_zero = false;
+    possible_nums.clear();
+    match button {
+        Button::Number(num) => {
+            // is reversible only if the last digit is the number
+            if curr_display % 10 == *num as usize {
+                let new_num = curr_display / 10;
+                if new_num == 0 {
+                    *any_went_to_zero = true;
+                } else {
+                    possible_nums.push(new_num);
+                }
+            }
+        }
+        Button::MulNumber(num) => {
+            // is reversible only if the display is divisible by the number
+            if curr_display % (*num as usize) == 0 {
+                let new_num = curr_display / (*num as usize);
+                if new_num == 0 {
+                    *any_went_to_zero = true;
+                } else {
+                    possible_nums.push(new_num);
+                }
+            }
+        },
+        Button::DivNumber(num) => {
+            // is reversible (num-1)-fold because there may have been a thrown away remainder
+            // another note: if this multiply overflows, we are in way too huge territory
+            let first_display = curr_display * (*num as usize);
+            if first_display <= max_value {
+                if first_display == 0 {
+                    *any_went_to_zero = true;
+                } else {
+                    for pn in 0..=((*num as usize) - 1) {
+                        possible_nums.push(first_display + pn);
+                    }
+                }
+            }
+        },
+        Button::ReplaceNumber(replace_a, with_b) => {
+            // there can be multiple possibilities; not all existing b's necessarily converted from a's
+            set_string_to_u(display_string_scratch, curr_display, 10);
+            indices_scratch.clear();
+            indices_scratch.extend(
+                display_string_scratch.as_bytes()
+                    .iter()
+                    .enumerate()
+                    .filter_map(|(i, &b)| (b == *with_b).then_some(i)),
+            );
+            if !indices_scratch.is_empty() {
+                // push all possibile combinations of these indices being either with_b or replace_a
+                for mask in 1..(1usize << indices_scratch.len()) {  // exclude 0 because if nothing changes, this operation is not worth doing at all
+                    for bit_index in 0..indices_scratch.len() {
+                        unsafe {    // look how reckless we are!
+                            if mask & (1usize << bit_index) != 0 {
+                                // had been changed when button was pushed
+                                display_string_scratch.as_bytes_mut()[indices_scratch[bit_index]] = *replace_a;
+                            } else {
+                                // had not been changed when button was pushed, because was already of value with_b
+                                display_string_scratch.as_bytes_mut()[indices_scratch[bit_index]] = *with_b;
+                            }
+                        }
+                    }
+                    let new_num = display_string_scratch.parse().unwrap();
+                    if new_num == 0 {
+                        *any_went_to_zero = true;
+                    } else {
+                        possible_nums.push(new_num);
+                    }
+                }
+            }
+        },
+        Button::Octal => {
+            // is reversible if curr display is a valid octal number, and can be converted back to decimal, AND is changed from the original in the process
+            set_string_to_u(display_string_scratch, curr_display, 10);
+            match u32::from_str_radix(display_string_scratch, 8) {
+                Ok(val) => {
+                    if val as usize != curr_display {
+                        if val == 0 {
+                            *any_went_to_zero = true;
+                        } else {
+                            possible_nums.push(val as usize);
+                        }
+                    }
+                },
+                _ => {}
+            }
+        },
+        Button::Backspace => {
+            // is reversible by adding any digit 0-9 to the end, as long as that does not make the value overflow the limit
+            let new_display_base = curr_display * 10;
+            for digit in 0usize..=9usize {
+                let new_display = new_display_base + digit;
+                if new_display <= max_value {
+                    possible_nums.push(new_display);
+                } else {
+                    break;
+                }
+            }
+        },
+    }
 }
 
 fn process(filename: &str, strategy: Strategy, verbose: bool) {
@@ -106,12 +212,12 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
     }
 
     let mut total_numbers = 0usize;
-    let mut num_set = HashSet::<usize>::from([0]);
-
     let mut display_string_scratch = String::with_capacity(32);
 
     if let Strategy::ButtonSequenceLimit(max) = strategy {
         let mut combo_iter = ComboIterator::with_capacity(button_list.len());
+
+        let mut num_set = HashSet::<usize>::from([0]);
 
         if verbose {
             println!("  0: (no buttons pushed)");
@@ -181,6 +287,7 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
                 }
             }
         }
+        */
     }
 
     for value in num_set {

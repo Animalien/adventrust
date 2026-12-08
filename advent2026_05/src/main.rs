@@ -1,5 +1,6 @@
 use arrayvec::ArrayVec;
 use std::collections::HashSet;
+use std::collections::VecDeque;
 use std::fs::read_to_string;
 
 use adventlib::*;
@@ -261,184 +262,43 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
     } else if let Strategy::DigitLimit(digit_limit) = strategy {
         let max_curr_display = 10usize.pow(digit_limit) - 1;
 
-        let mut can_go_to_zero_set = HashSet::<usize>::new();
-        let mut visited_value_set = HashSet::<usize>::new();
-        let mut indices_scratch = Vec::<usize>::with_capacity(4);
-
-        /*fn can_go_to_zero_recursive(
-            display: usize,
-            max_value: usize,
-            display_string_scratch: &mut String,
-            indices_scratch: &mut Vec<usize>,
-            can_go_to_zero_set: &mut HashSet<usize>,
-            visited_value_set: &mut HashSet<usize>,
-            button_list: &Vec<Button>,
-            button_text_list: &Vec<&str>,
-            verbose: bool,
-            recursion_depth: usize,
-        ) -> bool {
-        }
-        */
-
-        struct StackNode {
-            possible_nums: PossibleNumsArray,
-            pn_index: usize,
-            curr_button_index: usize,
+        struct Node {
+            curr_display: usize,
+            next_button_index: usize,
         }
 
-        let mut curr_button_index = 0usize;
-        for curr_display in 1..=max_curr_display {
-            // see if we can get to 0 using any combination of reverse-buttoning
+        // prime the deque
 
-            if can_go_to_zero_set.contains(&curr_display) {
-                if verbose {
-                    println!("  curr_display {curr_display} already flagged as can go to zero");
-                }
-                continue;
-            }
-
-            if visited_value_set.contains(&curr_display) {
-                if verbose {
-                    println!("  curr_display {curr_display} already visited");
-                }
-                continue;
-            }
-
-            visited_value_set.insert(curr_display);
-
-            let mut any_went_to_zero = false;
-            let mut possible_nums = PossibleNumsArray::new();
-            reverse_apply_button_to_curr_display(curr_display, max_curr_display, &button_list[curr_button_index], &mut display_string_scratch, &mut indices_scratch, &mut possible_nums, &mut any_went_to_zero);
-            if any_went_to_zero {
-                can_go_to_zero_set.insert(curr_display);
-                if verbose {
-                    println!("  went to zero after applying button {} in reverse to display value {}", button_text_list[curr_button_index], curr_display);
-                }
-                continue;
-            }
-
-            for (pn_index, pn) in possible_nums.iter().enumerate() {
-                if verbose {
-                    println!("  recursively calling with value {pn} ({}/{}) after applying button {} in reverse to display value {}", pn_index + 1, possible_nums.len(), button_text_list[button_index], display);
-                }
-                if can_go_to_zero_recursive(*pn, max_value, display_string_scratch, indices_scratch, can_go_to_zero_set, visited_value_set, button_list, button_text_list, verbose, recursion_depth + 1) {
-                    return true;
-                }
-            }
+        let mut deque = VecDeque::<Node>::new();
+        for button_index in 0..button_list.len() {
+            deque.push_back(Node { curr_display: 0usize, next_button_index: button_index });
         }
 
-        for value in &can_go_to_zero_set {
-            total_numbers += value;
+        // iterate until deque is empty
 
-        }
-
-        /*
-        let mut num_count_map = HashMap::<usize, usize>::new();
-
-        let mut button_sequence = vec![0usize];
-        let mut value_stack = vec![0usize];
-        let mut curr_display = 0usize;
-        apply_button_to_curr_display(&mut curr_display, &button_list[*button_sequence.last().unwrap()], &mut display_string_scratch);
-
-        fn print_curr_state(context: &str, button_text_list: &Vec<&str>, button_sequence: &Vec<usize>, value_stack: &Vec<usize>, curr_display: usize) {
-            print!("  buttons{context}: ");
-            for button_index in button_sequence {
-                print!("{}", button_text_list[*button_index]);
-            }
-            print!(", values in stack:");
-            for value in value_stack {
-                print!(" {}", value);
-            }
-            println!(", curr display = {curr_display}");
-
-            println!("  counts of buttons in stack:  {} of {}, {} of {}, {} of {}",
-                button_sequence.iter().filter(|&&x| x == 0).count(), button_text_list[0],
-                button_sequence.iter().filter(|&&x| x == 1).count(), button_text_list[1],
-                button_sequence.iter().filter(|&&x| x == 2).count(), button_text_list[2],
-            );
-        }
-
-        if verbose {
-            print_curr_state("", &button_text_list, &button_sequence, &value_stack, curr_display);
-        }
-
-        let mut count = 0usize;
-        loop {
-            //let prev_count = count;
-            //let divisor = 10_000_000_usize;
-            count += 1;
-            //if prev_count/divisor != count/divisor {
-            //    println!("count = {count}");
-            //}
-            if count > 1000 {
-                println!("Breaking out at count = {count}");
-                break;
-            }
-
-            if button_sequence.is_empty() {
-                break;
-            }
-            assert_eq!(button_sequence.len(), value_stack.len());
-
-            if curr_display > max_curr_display || (!value_stack.is_empty() && *value_stack.last().unwrap() == curr_display) {
-                assert!(!value_stack.is_empty());
-                
-                loop {
-                    let last_button_index = button_sequence.last_mut().unwrap();
-                    *last_button_index += 1;
-                    if *last_button_index < button_list.len() {
-                        curr_display = *value_stack.last().unwrap();
-                        apply_button_to_curr_display(&mut curr_display, &button_list[*last_button_index], &mut display_string_scratch);
-                        if verbose {
-                            print_curr_state(" after incrementing", &button_text_list, &button_sequence, &value_stack, curr_display);
-                        }
-                        break;
-                    } else {
-                        curr_display = value_stack.pop().unwrap();
-                        button_sequence.pop();
-
-                        if button_sequence.is_empty() {
-                            break;
-                        }
-
-                        if verbose {
-                            print_curr_state(" after popping", &button_text_list, &button_sequence, &value_stack, curr_display);
-                        }
-                    }
-                }
-            } else {
-                let num_count = num_count_map.entry(curr_display).or_insert(0usize);
-                *num_count += 1;
-                if *num_count == 1 {
-                    if curr_display == 573 {   //verbose {
-                        println!("  ***** added {curr_display} to set!  total = {} + {} = {};  count = {count}", total_numbers, curr_display, total_numbers + curr_display);
-                        print_curr_state(" after adding", &button_text_list, &button_sequence, &value_stack, curr_display);
-                    }
-
-                    total_numbers += curr_display;
-                } else if curr_display == 573 {
-                    println!("  ***** {curr_display} already in map, with count = {}!  total = {} + {} = {};  count = {count}", *num_count, total_numbers, curr_display, total_numbers + curr_display);
-                    print_curr_state(" after finding", &button_text_list, &button_sequence, &value_stack, curr_display);
-
-                    panic!("First to get a second one")
-                }
-                button_sequence.push(0);
-                value_stack.push(curr_display);
-                apply_button_to_curr_display(&mut curr_display, &button_list[0], &mut display_string_scratch);
-                if verbose {
-                    print_curr_state(" after pushing", &button_text_list, &button_sequence, &value_stack, curr_display);
+        while !deque.is_empty() {
+            let node = deque.pop_front().unwrap();
+            let mut curr_display = node.curr_display;
+            apply_button_to_curr_display(&mut curr_display, &button_list[node.next_button_index], &mut display_string_scratch);
+            
+            if curr_display <= max_curr_display && num_set.insert(curr_display) {
+                for button_index in 0..button_list.len() {
+                    deque.push_back(Node { curr_display, next_button_index: button_index });
                 }
             }
         }
         */
     }
 
+    for value in num_set {
+        total_numbers += value;
+    }
     println!("  Total = {total_numbers}");
 }
 
 fn main() {
-    //process("Example.txt", Strategy::ButtonSequenceLimit(3), true);
+    process("Example.txt", Strategy::ButtonSequenceLimit(3), true);
     process("Input.txt", Strategy::ButtonSequenceLimit(3), false);
-    process("Example.txt", Strategy::DigitLimit(4), true);
-    //process("Input.txt", Strategy::DigitLimit(4), false);
+    process("Example.txt", Strategy::DigitLimit(4), false);
+    process("Input.txt", Strategy::DigitLimit(4), false);
 }

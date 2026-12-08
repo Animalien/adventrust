@@ -265,7 +265,7 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
         let mut visited_value_set = HashSet::<usize>::new();
         let mut indices_scratch = Vec::<usize>::with_capacity(4);
 
-        fn can_go_to_zero_recursive(
+        /*fn can_go_to_zero_recursive(
             display: usize,
             max_value: usize,
             display_string_scratch: &mut String,
@@ -277,53 +277,59 @@ fn process(filename: &str, strategy: Strategy, verbose: bool) {
             verbose: bool,
             recursion_depth: usize,
         ) -> bool {
-            if can_go_to_zero_set.contains(&display) {
-                if verbose {
-                    println!("  display {display} already flagged as can go to zero");
-                }
-                return true;
-            }
+        }
+        */
 
-            if visited_value_set.contains(&display) {
-                if verbose {
-                    println!("  display {display} already visited");
-                }
-                return false;
-            }
-
-            visited_value_set.insert(display);
-
-            for (button_index, button) in button_list.iter().enumerate() {
-                let mut any_went_to_zero = false;
-                let mut possible_nums = PossibleNumsArray::new();
-                reverse_apply_button_to_curr_display(display, max_value, button, display_string_scratch, indices_scratch, &mut possible_nums, &mut any_went_to_zero);
-                if any_went_to_zero {
-                    can_go_to_zero_set.insert(display);
-                    if verbose {
-                        println!("  went to zero after applying button {} in reverse to display value {} -- recursion depth {recursion_depth}", button_text_list[button_index], display);
-                    }
-                    return true;
-                }
-
-                for (pn_index, pn) in possible_nums.iter().enumerate() {
-                    if verbose {
-                        println!("  recursively calling with value {pn} ({}/{}) after applying button {} in reverse to display value {} -- recursion depth {recursion_depth}", pn_index + 1, possible_nums.len(), button_text_list[button_index], display);
-                    }
-                    if can_go_to_zero_recursive(*pn, max_value, display_string_scratch, indices_scratch, can_go_to_zero_set, visited_value_set, button_list, button_text_list, verbose, recursion_depth + 1) {
-                        return true;
-                    }
-                }
-            }
-
-            false
+        struct StackNode {
+            possible_nums: PossibleNumsArray,
+            pn_index: usize,
+            curr_button_index: usize,
         }
 
+        let mut curr_button_index = 0usize;
         for curr_display in 1..=max_curr_display {
             // see if we can get to 0 using any combination of reverse-buttoning
 
-            if can_go_to_zero_recursive(curr_display, max_curr_display, &mut display_string_scratch, &mut indices_scratch, &mut can_go_to_zero_set, &mut visited_value_set, &button_list, &button_text_list, verbose, 0) {
-                total_numbers += curr_display;
+            if can_go_to_zero_set.contains(&curr_display) {
+                if verbose {
+                    println!("  curr_display {curr_display} already flagged as can go to zero");
+                }
+                continue;
             }
+
+            if visited_value_set.contains(&curr_display) {
+                if verbose {
+                    println!("  curr_display {curr_display} already visited");
+                }
+                continue;
+            }
+
+            visited_value_set.insert(curr_display);
+
+            let mut any_went_to_zero = false;
+            let mut possible_nums = PossibleNumsArray::new();
+            reverse_apply_button_to_curr_display(curr_display, max_curr_display, &button_list[curr_button_index], &mut display_string_scratch, &mut indices_scratch, &mut possible_nums, &mut any_went_to_zero);
+            if any_went_to_zero {
+                can_go_to_zero_set.insert(curr_display);
+                if verbose {
+                    println!("  went to zero after applying button {} in reverse to display value {}", button_text_list[curr_button_index], curr_display);
+                }
+                continue;
+            }
+
+            for (pn_index, pn) in possible_nums.iter().enumerate() {
+                if verbose {
+                    println!("  recursively calling with value {pn} ({}/{}) after applying button {} in reverse to display value {}", pn_index + 1, possible_nums.len(), button_text_list[button_index], display);
+                }
+                if can_go_to_zero_recursive(*pn, max_value, display_string_scratch, indices_scratch, can_go_to_zero_set, visited_value_set, button_list, button_text_list, verbose, recursion_depth + 1) {
+                    return true;
+                }
+            }
+        }
+
+        for value in &can_go_to_zero_set {
+            total_numbers += value;
+
         }
 
         /*

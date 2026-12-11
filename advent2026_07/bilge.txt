@@ -1,0 +1,774 @@
+Processing contents of Example.txt
+  updating dependencies for A
+  updating dependencies for A
+  updating dependencies for B
+  updating dependencies for D
+  updating dependencies for E
+  updating dependencies for H
+  updating dependencies for F
+  updating dependencies for C
+  updating dependencies for F
+  updating dependencies for E
+  updating dependencies for D
+  updating dependencies for C
+  updating dependencies for SHOVEL
+  updating dependencies for B
+  Location map:
+    A is at 10606,13707
+    B is at 10623,13546
+    C is at 10410,13777
+    D is at 10501,13717
+    E is at 10379,13888
+    F is at 9960,13817
+    G is 0,0 RelativeTo H
+    SHOVEL is at 10185,13797
+  Location of SHOVEL is 10185,13797
+Processing contents of Input.txt
+  Location map:
+    B is at 12802,18167
+    BB is at 12760,18551
+    BBDTK is Between NF and FTCGJ
+    BBJR is at 13052,18206
+    BBST is Between FPB and DP
+    BBST is Between DP and FQM
+    BBVQCN is 240,89 RelativeTo WBSF
+    BBVQVK is at 12221,18469
+    BC is -185,-4 RelativeTo PSHQR
+    BD is -157,-84 RelativeTo NP
+    BFBCNS is at 12486,18540
+    BFNWH is at 12736,19304
+    BFRTGH is Between FJGWF and WVG
+    BFRTGH is Between FJGWF and QRN
+    BFSNM is Between PNMN and HKGRMH
+    BFSNM is Between DGTHPH and MMSCT
+    BGR is -87,-74 RelativeTo PS
+    BHMV is at 14762,14087
+    BHPJK is at 15063,13958
+    BHQW is Between TBHDM and PGWF
+    BJD is 87,-165 RelativeTo WSMWK
+    BJMP is at 12730,18413
+    BJPW is at 13330,18755
+    BJQ is Between WCPBJP and GHH
+    BKS is at 12941,14069
+    BKVFCQ is at 14905,13782
+    BM is Between CMGDPF and PT
+    BMQ is at 12933,18195
+    BMT is at 12790,18622
+    BN is -235,33 RelativeTo NSJC
+    BNJCCG is at 13629,12828
+    BNJQJ is at 12720,18108
+    BNVTH is at 14503,14578
+    BPH is -14,-160 RelativeTo TBB
+    BPKD is at 13277,18405
+    BQN is at 14507,13247
+    BRGWNR is Between HPSQ and KVBR
+    BRGWNR is Between HPSQ and HB
+    BVDQHK is Between FC and KGH
+    BVQ is at 14144,13358
+    BW is 269,-157 RelativeTo KNSH
+    BWRJQR is at 12226,18281
+    C is at 12745,18904
+    CBCQ is Between FHTR and WWSWQ
+    CCRP is at 14103,13223
+    CCVGQ is at 12142,18597
+    CD is -118,-127 RelativeTo FKP
+    CDC is 121,-35 RelativeTo RGBP
+    CDC is 121,-35 RelativeTo MFB
+    CDV is at 14481,13784
+    CDWNT is 77,-156 RelativeTo DVNHS
+    CFTBTW is at 14286,12485
+    CFWQHH is at 13096,18646
+    CGC is at 12997,18138
+    CGT is 176,-330 RelativeTo DHVJ
+    CGWB is 10,37 RelativeTo HQTCBG
+    CHGVKQ is at 12342,18514
+    CHHS is Between GGKR and RVJSDV
+    CHN is Between GT and TSWT
+    CJHVJJ is Between STNBN and VGTSJ
+    CMGDPF is -67,-155 RelativeTo FG
+    CMHMHM is Between SSFK and KTKW
+    CMQSB is Between VJDHS and SHJ
+    CMQSB is Between WDKTF and VJDHS
+    CNJHP is -135,-117 RelativeTo KNBHNN
+    CPG is at 13140,18546
+    CQ is at 12865,18228
+    CQR is Between RTHJSW and RTMWSW
+    CQR is Between RSVFD and WV
+    CQWQ is at 14943,13766
+    CR is Between JFFB and JQRJD
+    CRDSK is at 13076,18992
+    CRJ is Between GN and MRTPPB
+    CRJ is 31,-77 RelativeTo KBQSRN
+    CS is at 12966,18317
+    CSKFSP is 1,62 RelativeTo MSJCMK
+    CSRRJ is at 13525,14119
+    CT is Between CQB and NG
+    CT is Between SM and NG
+    CTJDG is Between CHHS and HF
+    CTJDG is -313,-70 RelativeTo RSQ
+    CTQ is 68,120 RelativeTo KQT
+    CTQ is 68,120 RelativeTo KWGR
+    CTSM is at 12958,19206
+    CV is 117,266 RelativeTo RSDPHR
+    CV is Between DGQ and FHSS
+    CVQBMK is 71,56 RelativeTo WSR
+    D is Between JDDDC and MFB
+    D is 56,-23 RelativeTo NCDJSR
+    DBB is -55,130 RelativeTo NSQ
+    DBNGGS is 135,117 RelativeTo WGT
+    DBP is Between TFBGR and TVJ
+    DBP is Between HW and NS
+    DC is 72,-75 RelativeTo QFKQ
+    DC is -103,229 RelativeTo DR
+    DCNRS is -4,-125 RelativeTo DTQHT
+    DCTDHT is Between HMCSW and WHFH
+    DCTJF is Between BRJTB and QFGDC
+    DCTJF is -38,-119 RelativeTo RF
+    DDTM is 265,-20 RelativeTo TSPW
+    DDTM is -252,42 RelativeTo HNCNBB
+    DDTTM is Between HCMH and CHRC
+    DDTTM is -219,-46 RelativeTo VPC
+    DFV is Between KWGR and PFDDST
+    DG is 146,-87 RelativeTo WHFH
+    DGC is at 12961,18990
+    DGJ is 33,-145 RelativeTo KNVDH
+    DGJ is Between HFDNG and GWGS
+    DGKFK is at 12801,18914
+    DGSDBC is at 13135,18448
+    DGSJ is -139,84 RelativeTo TN
+    DH is at 13457,18541
+    DHJQQ is at 13136,13840
+    DHK is at 14999,13649
+    DJJ is Between BJ and SKM
+    DJJ is Between BS and JD
+    DKPFW is at 13156,13546
+    DM is at 13395,18494
+    DMT is -31,-57 RelativeTo DDCC
+    DMT is -31,-57 RelativeTo DGTHPH
+    DPC is Between GHWPG and TWSMW
+    DPKHNN is at 13121,18609
+    DQMBPN is at 12986,19464
+    DQTB is 59,-194 RelativeTo RHWGVQ
+    DS is Between DVC and KG
+    DS is 119,-123 RelativeTo PBJD
+    DV is Between WFJ and PFSB
+    DV is 11,135 RelativeTo PDPR
+    DVC is 82,-13 RelativeTo WKGVT
+    DVSKSF is Between TDWJJJ and GDHCWJ
+    DWD is -170,-114 RelativeTo NM
+    DWPQ is -269,157 RelativeTo NV
+    DWRCHR is Between WG and CJKS
+    F is at 13979,17834
+    FBBK is Between GRWM and HWWM
+    FBBK is Between GRWM and MHSMPP
+    FBHJVW is 59,86 RelativeTo NPKDR
+    FCHP is at 13056,18323
+    FCN is 85,42 RelativeTo DMRV
+    FDTNC is -53,126 RelativeTo SM
+    FDTNC is -53,126 RelativeTo CR
+    FGBF is Between CBCQ and PFDDST
+    FGBF is 115,-59 RelativeTo SJKCDG
+    FGMJWG is Between GQF and KBMKP
+    FGMJWG is Between KSJPN and KBMKP
+    FHQ is at 12885,18118
+    FHSS is -87,165 RelativeTo WFR
+    FHTR is -82,231 RelativeTo FVNV
+    FJDM is -38,-119 RelativeTo RF
+    FJDM is Between TVJ and TFBGR
+    FJGWF is Between HFTC and TKK
+    FJHNV is at 13587,15049
+    FJJTVR is Between WR and GCFPG
+    FKFD is -250,-241 RelativeTo TNHW
+    FMCK is -284,43 RelativeTo FBQKWV
+    FMHD is 98,65 RelativeTo RVJSDV
+    FMT is -118,47 RelativeTo CTP
+    FMWJ is Between SFQC and TN
+    FMWJ is Between TN and WRSS
+    FNB is at 13145,18475
+    FNHQ is 252,109 RelativeTo RMWQSJ
+    FNVWMT is 153,-150 RelativeTo FC
+    FP is Between VHV and SJVHTP
+    FP is Between HGF and RGCPR
+    FPP is Between DWRCHR and JDJWB
+    FPP is Between WR and JDJWB
+    FPTTP is Between QVJRJ and BQHK
+    FQ is at 13567,18485
+    FQFM is at 14930,14063
+    FQM is at 14645,12927
+    FQT is at 14800,13869
+    FR is at 13932,13941
+    FSGGR is -118,-127 RelativeTo FKP
+    FSJQGJ is at 13885,13433
+    FSMCN is Between QVJRJ and BQHK
+    FT is at 12629,18632
+    FTHHN is -285,177 RelativeTo PKC
+    FTMC is -70,119 RelativeTo KJJWJ
+    FTSFRG is at 14793,14005
+    FVPF is Between BHG and MBGTH
+    FVPF is Between MNQKPN and CQNFT
+    FVWSHQ is Between CKW and BGR
+    FVWSHQ is Between SPGGPN and CKW
+    FW is at 13555,18635
+    FWHF is -100,71 RelativeTo WT
+    FWHF is -100,71 RelativeTo GCHT
+    G is at 12620,19230
+    GC is Between KVVKMB and WWDHKS
+    GCGBJB is at 12893,18388
+    GCQSQ is at 12931,19106
+    GCRHDP is at 13505,18585
+    GDPBG is at 12861,19384
+    GFHR is at 14162,13699
+    GFWTB is at 14089,13509
+    GG is 106,-265 RelativeTo WTNQP
+    GGKR is -98,-65 RelativeTo CVHCV
+    GGWKM is at 12973,18580
+    GHQSN is at 12503,19453
+    GHV is -247,-172 RelativeTo CVFR
+    GJ is Between VHJVW and FJJTVR
+    GJ is -311,-359 RelativeTo FDHB
+    GK is at 15650,14162
+    GKHC is -287,63 RelativeTo WKMQFV
+    GKQBKK is -59,194 RelativeTo JJ
+    GKRDK is -320,61 RelativeTo VD
+    GM is 81,35 RelativeTo JHTQWK
+    GMCHJ is Between GWHGFM and HRKR
+    GMVN is at 14714,13707
+    GMWN is Between NHMV and HFMSBR
+    GMWN is Between FD and NHMV
+    GN is Between PB and BT
+    GNDSBC is at 13087,18337
+    GNGVQ is Between FMHD and CVHCV
+    GNKQRJ is Between VGJHF and MTF
+    GNKQRJ is 54,73 RelativeTo FHD
+    GP is 235,-33 RelativeTo PQD
+    GPHTRT is Between WSR and TNNK
+    GPHTRT is 35,33 RelativeTo RNW
+    GPHTRT is Between JSS and PF
+    GPTWGJ is Between QFGDC and BRJTB
+    GPTWGJ is 215,88 RelativeTo QFF
+    GQF is at 14581,13928
+    GQWQR is at 12937,18529
+    GR is at 12979,18368
+    GS is 165,-4 RelativeTo VK
+    GSD is at 12808,18967
+    GVG is at 14691,13652
+    GVPR is Between TF and FSGGR
+    GVPR is Between CM and CJ
+    GW is at 13210,18131
+    GWHD is 72,-75 RelativeTo QFKQ
+    GWHD is 39,307 RelativeTo CTVN
+    GWHGFM is at 14869,14316
+    GWS is Between FSGT and VFGMFQ
+    GWS is Between GNWN and FSGT
+    GWWGHV is -81,-35 RelativeTo VWJJK
+    H is at 12960,18630
+    HB is Between SQKNG and WJMK
+    HBBGPV is at 14401,13049
+    HBK is Between CJ and CM
+    HBT is at 12701,18553
+    HBWNDH is Between GHV and HJMKM
+    HBWNDH is Between HJMKM and NMPHGB
+    HC is at 12213,18458
+    HCBB is at 13802,13561
+    HDBV is -132,22 RelativeTo JNSCJ
+    HDBV is -132,22 RelativeTo BDK
+    HDPFKB is Between PSHQR and MSJCMK
+    HF is Between GM and VWJJK
+    HFMSBR is Between TWC and SKB
+    HGR is at 13328,18670
+    HHDRQV is Between NRSJPR and JW
+    HHDRQV is -96,-220 RelativeTo HVWP
+    HKBMRH is at 13062,18838
+    HM is Between CGT and VBQ
+    HM is Between JMN and VBQ
+    HMVTC is at 12662,18225
+    HPD is at 13412,18813
+    HPGGS is at 14211,13959
+    HQN is at 12976,19318
+    HRJJHQ is at 12984,19036
+    HRKR is Between WWNSGS and MJFKM
+    HRKR is Between BT and PB
+    HSBPQB is Between VWGW and RDK
+    HT is at 12767,18695
+    HTR is at 12871,18399
+    HTVVV is Between TDRNG and KWM
+    HTVVV is -33,-173 RelativeTo MMSCT
+    HVKWB is -225,156 RelativeTo HDMH
+    HVWP is -11,-214 RelativeTo MT
+    HWMQ is at 13569,13306
+    HWPHV is Between CKMK and JJS
+    HWPHV is Between HDPFKB and RFS
+    HWQNQT is -10,-37 RelativeTo GTSHJ
+    HWWM is 66,-110 RelativeTo JVR
+    J is at 12212,18529
+    JBB is at 14916,13673
+    JBDPF is at 13378,13710
+    JC is at 12824,18243
+    JCGBB is 116,281 RelativeTo CMHMHM
+    JCGBB is 116,281 RelativeTo RJCMM
+    JCSKRB is Between QCDMRN and CMMW
+    JCSKRB is 39,6 RelativeTo TKK
+    JDDDC is 261,-186 RelativeTo CQB
+    JDDGTC is at 15047,12942
+    JDKW is Between TWJV and KJNPV
+    JFFB is Between PTQJWM and RNTDNC
+    JG is Between QSCMF and HCMH
+    JG is Between WRSBC and WWRB
+    JGFDG is at 13135,18617
+    JGHBJR is Between PFNS and WHH
+    JGHBJR is Between PSHB and PFNS
+    JGJBQ is Between CWFW and SWCN
+    JGJBQ is Between NRTCQN and QSCMF
+    JGQKTG is Between GTSHJ and CGWB
+    JGW is -243,110 RelativeTo KKTJ
+    JH is at 13096,18384
+    JHH is Between HNJ and WQG
+    JHH is Between X and WQG
+    JHM is at 15189,12874
+    JJH is at 13618,13264
+    JJN is at 13553,13911
+    JJNV is Between BN and PQD
+    JJNV is 189,-136 RelativeTo KHQD
+    JJS is 193,174 RelativeTo HVSF
+    JK is at 14793,13830
+    JKG is at 12770,18949
+    JM is Between WSCN and FVNV
+    JM is 5,-7 RelativeTo SNR
+    JMBJDB is at 13084,18366
+    JMCGT is at 14703,14130
+    JNSCJ is Between JJ and DQTB
+    JP is at 13091,18667
+    JPQMNG is at 12729,18750
+    JQRJD is 77,-156 RelativeTo DVNHS
+    JSM is at 13437,13554
+    JT is -291,-155 RelativeTo GTPSC
+    JT is -291,-155 RelativeTo HFDNG
+    JTD is at 13718,12438
+    JTF is Between DVMG and BHQW
+    JTN is at 13093,18895
+    JV is at 12791,18576
+    JWSS is -121,-154 RelativeTo PJ
+    JWSS is Between WBS and WHKDBS
+    K is at 12200,18635
+    KB is at 12231,18093
+    KBMKP is Between WJWW and QJPNSR
+    KBP is Between CCPQNB and GSS
+    KC is at 13814,12971
+    KCBC is at 15594,13872
+    KCBPH is 111,70 RelativeTo HW
+    KCSRJJ is Between NMBB and JGQKTG
+    KF is at 12233,18633
+    KFKSPH is at 12692,18448
+    KG is Between BBDTK and DBHP
+    KGH is -153,150 RelativeTo MS
+    KH is Between VRJD and RPQSGT
+    KH is Between HVKWB and HN
+    KHRRG is Between FMPMB and QPHFW
+    KJNKQ is -70,119 RelativeTo KJJWJ
+    KK is 93,115 RelativeTo VT
+    KK is 93,115 RelativeTo T
+    KKNM is Between MBGTH and BHG
+    KKNM is -363,47 RelativeTo RM
+    KKTJ is 117,172 RelativeTo MJ
+    KM is at 12837,18225
+    KNKCDG is Between JPC and GD
+    KP is at 12944,18367
+    KPWMRM is Between QB and RWCS
+    KPWMRM is Between QTDDH and QB
+    KQT is 27,253 RelativeTo CWBS
+    KQT is Between TNNK and WSR
+    KRP is Between HVSF and NC
+    KRP is 170,-46 RelativeTo MRNKBF
+    KRPCR is Between MKKRG and KCBC
+    KRPCR is Between DWPQ and KNSH
+    KSVGGJ is at 14113,13749
+    KTF is at 13615,14453
+    KTKKSF is 262,137 RelativeTo NJWP
+    KTKW is 92,-157 RelativeTo TCWVWF
+    KTP is 152,-145 RelativeTo VGJHF
+    KVBR is Between WMQR and TJRVD
+    KVC is Between PSMSK and GWGS
+    KVC is Between PSMSK and SSVDD
+    KVGGC is Between TJQN and TWGS
+    KVVKMB is at 13966,15066
+    KW is 225,-156 RelativeTo HN
+    M is -86,-291 RelativeTo QPNM
+    M is -110,47 RelativeTo HBK
+    MBNFBC is Between RKCN and GKRDK
+    MBNFBC is Between GNGVQ and GKRDK
+    MC is at 12268,18159
+    MCFTP is -206,171 RelativeTo CMMW
+    MCHDG is at 13752,14926
+    MCTF is at 12166,18786
+    MDNDGC is 155,-59 RelativeTo VMQFJF
+    MDNDGC is 155,-59 RelativeTo PSHB
+    MF is Between FNVWMT and MS
+    MF is Between FWT and WDJ
+    MG is at 12993,18852
+    MGPH is Between RWCS and BVDQHK
+    MHJWBQ is 119,-123 RelativeTo PBJD
+    MHJWBQ is -86,-291 RelativeTo QPNM
+    MHKH is -141,3 RelativeTo HPN
+    MHRPS is Between TTVB and KHQD
+    MHRPS is Between BDK and TTVB
+    MHSMPP is Between GP and NSJC
+    MJ is Between QVJ and KVGGC
+    MJDG is at 15040,14024
+    MJFKCD is Between FSPS and VBJ
+    MJFKCD is Between TJRVD and FSPS
+    MJT is -7,8 RelativeTo MFFS
+    MJT is -7,8 RelativeTo RFPJTC
+    MKFC is 145,184 RelativeTo KMB
+    MKKRG is Between MFFS and GMCHJ
+    MKT is -313,-70 RelativeTo RSQ
+    MKVB is 106,-265 RelativeTo WTNQP
+    MKWT is at 14930,13642
+    MMGC is Between RD and SWGFD
+    MMGC is 134,74 RelativeTo FB
+    MPFWW is Between JSRTPF and MMGC
+    MPFWW is Between NBH and JSRTPF
+    MPWJ is 166,-258 RelativeTo GHH
+    MQBPNW is at 13186,17639
+    MQJ is at 14527,14055
+    MQTHC is at 13202,18754
+    MRJ is at 13832,18073
+    MRTPPB is 176,-330 RelativeTo DHVJ
+    MSJCMK is 185,4 RelativeTo KKHCBG
+    MSQT is Between GS and VTFNW
+    MT is Between RGK and FKTSB
+    MT is Between JHRWP and BKV
+    MTF is Between HNJ and HKK
+    MTF is -152,145 RelativeTo WVQVFB
+    MTWKT is Between MKFC and NTWC
+    MWNH is Between JCWDT and DPTN
+    MWNH is -34,112 RelativeTo BCSMG
+    N is at 13188,18516
+    NB is at 13012,18225
+    NC is -193,-174 RelativeTo CKMK
+    NCM is 168,-32 RelativeTo GDPJH
+    NCNWGB is Between JGQKTG and DCWFHB
+    NDV is at 12529,18514
+    NFNM is -79,26 RelativeTo VHJDF
+    NFNM is -79,26 RelativeTo WRSNB
+    NGMHW is at 12881,18306
+    NH is at 11875,18791
+    NHQCG is Between JHRWP and BKV
+    NHQCG is Between FSMCN and QCQ
+    NJ is Between WSHB and RGK
+    NJFDKN is at 14594,14111
+    NKVFTM is at 12468,18923
+    NMBB is Between NCM and NVH
+    NMK is Between DKMB and NJ
+    NMK is Between DKMB and RNJGJS
+    NMPHGB is Between FHSS and WSMWK
+    NNHQS is 168,-32 RelativeTo GDPJH
+    NNHQS is Between CQNFT and MNQKPN
+    NNJNDN is at 14088,14385
+    NP is Between KJNKQ and KSVGGJ
+    NQMDVV is 78,86 RelativeTo NGGW
+    NQMDVV is Between RGCPR and HGF
+    NR is Between QWWNMT and GHFJM
+    NR is Between GCHT and BPH
+    NRGF is at 15096,13857
+    NRRQK is 116,-76 RelativeTo FCND
+    NRTCQN is 252,109 RelativeTo RMWQSJ
+    NS is 39,307 RelativeTo CTVN
+    NSW is Between RPRNTR and RGRH
+    NSW is Between CHRC and RPRNTR
+    NT is at 12838,19005
+    NTRQKK is 404,-108 RelativeTo FCGH
+    NTT is at 14085,13817
+    NTTV is Between HFQQCC and DDCC
+    NTTV is Between TRBQCT and HFQQCC
+    NVDCC is at 12799,18477
+    NVFCT is -198,42 RelativeTo GCFPG
+    NVFCT is -198,42 RelativeTo QJFGDW
+    NVV is Between GFWTB and VBPJ
+    NWFKMG is -194,-78 RelativeTo VTCSK
+    NWFKMG is Between KSJPN and TGJTQH
+    P is Between WWKJP and NTFFKP
+    P is Between CHN and SHT
+    PBHMT is 13,196 RelativeTo HCMH
+    PBR is 122,-111 RelativeTo FGR
+    PBSVJ is at 14827,13829
+    PC is at 13880,18890
+    PDPSMB is Between BJQ and VKFTKM
+    PDPSMB is Between DVPC and VKFTKM
+    PF is -279,-275 RelativeTo GF
+    PF is -279,-275 RelativeTo CD
+    PFB is at 13190,13264
+    PFDDST is Between SSWHT and SGRVN
+    PFNS is 59,-50 RelativeTo NPCBCF
+    PFRS is at 13226,18295
+    PFSB is 10,-296 RelativeTo VRJD
+    PGWF is Between HQTCBG and HWQNQT
+    PGWF is Between JQ and RDMVNW
+    PHB is 118,-47 RelativeTo KGWMHP
+    PHS is at 15114,13588
+    PHWJQT is Between MTWKT and QCQ
+    PHWJQT is -190,-8 RelativeTo RWTH
+    PJMJR is at 13939,13009
+    PKDQ is 105,-289 RelativeTo GFHCPB
+    PKDQ is -71,12 RelativeTo DW
+    PKGK is 56,-23 RelativeTo NCDJSR
+    PKGK is 205,-343 RelativeTo HNJ
+    PKJDJ is at 14227,13207
+    PMTPM is at 14790,13576
+    PNK is at 13393,18253
+    PNMN is Between KTKKSF and DCNRS
+    PNVSR is at 13736,18011
+    PPB is at 12595,18598
+    PPPSD is at 13667,13222
+    PS is Between SC and SJVHTP
+    PSQH is at 13285,12640
+    PT is Between SHWTC and NJKN
+    PT is Between NJKN and VBJ
+    PTRTC is -194,-78 RelativeTo VTCSK
+    PV is -198,-176 RelativeTo RNPMK
+    PVCW is 34,40 RelativeTo RVCS
+    Q is at 13107,18490
+    QBFJGP is -103,258 RelativeTo RKKV
+    QCBND is Between KSBB and RGPGVR
+    QCBND is Between GT and TSWT
+    QDKDV is Between RHHJ and DBVQNV
+    QDKDV is Between VMQNPV and NPKDR
+    QF is at 12948,18844
+    QG is Between KGWMHP and FMT
+    QJ is at 12863,18416
+    QJFGDW is Between CMFTP and WQMPWD
+    QNGV is Between DG and PKTSGB
+    QNGV is Between PKTSGB and KBP
+    QNQ is at 15364,14005
+    QP is at 13615,13675
+    QQ is at 12901,19222
+    QR is at 14180,14019
+    QRN is at 13543,12790
+    QSDPD is Between HNCNBB and WRSNB
+    QSMPQ is 11,185 RelativeTo VRPRGS
+    QSMPQ is 11,185 RelativeTo KTKW
+    QSSQ is at 14617,12970
+    QT is -243,54 RelativeTo WBSF
+    QT is -243,54 RelativeTo HPN
+    QTDDH is 105,-289 RelativeTo GFHCPB
+    QTFJ is at 13003,18695
+    QVJ is -185,117 RelativeTo HKNQ
+    QVP is at 14772,14073
+    QW is at 13237,18494
+    QWGB is at 12688,17856
+    R is at 12877,18643
+    RBR is at 12481,18872
+    RBWFS is Between NHQCG and JDDGTC
+    RCTJHQ is at 13433,18415
+    RD is at 15630,13824
+    RDMVNW is Between HDMH and KW
+    RDQHHQ is at 12802,18755
+    RFCTS is at 14613,14255
+    RFKQT is -165,4 RelativeTo VTFNW
+    RFPJTC is -201,-66 RelativeTo DBB
+    RGBP is Between TWVJ and NCNWGB
+    RGPGVR is 134,74 RelativeTo FB
+    RGRH is Between PCPCCF and BKVFCQ
+    RHGFHC is at 13343,18490
+    RHHJ is -119,-306 RelativeTo RTMWSW
+    RJCMM is Between DVMG and BHQW
+    RK is at 13399,18326
+    RKCN is at 14076,14215
+    RM is -179,336 RelativeTo CMCGWB
+    RMJ is Between KNBHNN and DBNGGS
+    RMJ is Between DCFB and JMN
+    RNJGJS is at 14925,14154
+    RNNSQJ is Between VKWC and GC
+    RNNSQJ is Between TDWJJJ and GDHCWJ
+    RNPMK is Between BD and RPH
+    RNQ is at 12793,18519
+    RNTBCM is at 14384,13563
+    RNTDNC is -161,205 RelativeTo WHKDBS
+    RPC is at 13186,17581
+    RPH is Between VQMKWN and DMRV
+    RPQSGT is -10,296 RelativeTo WFJ
+    RPRPP is Between NRSJPR and JW
+    RR is at 13448,13819
+    RRBD is -117,-1 RelativeTo JQ
+    RRBD is Between FGR and WSNR
+    RRJ is at 14767,13830
+    RS is at 14669,13852
+    RSVFD is -156,29 RelativeTo KWM
+    RTFPPD is at 12489,18577
+    RTHJSW is 119,306 RelativeTo DBVQNV
+    RVCCDQ is Between TSPW and JSDJ
+    RVCCDQ is Between PDQRNG and CQQJQ
+    RVGF is at 13229,18781
+    RVKCJP is Between WWKJP and NTFFKP
+    RVSJ is Between CV and PN
+    RVSJ is Between PN and SHT
+    S is at 12410,18438
+    SDK is 400,-66 RelativeTo HHDRQV
+    SFCMN is at 12874,18474
+    SFQC is at 13629,13713
+    SFSGW is at 14355,12631
+    SGRVN is Between CJHVJJ and HMCSW
+    SHDDC is at 12187,18442
+    SHJ is 116,-76 RelativeTo FCND
+    SHKRF is at 13025,18269
+    SHM is Between HKGRMH and FD
+    SHOVEL is at 13048,18671
+    SHVBSB is at 14871,13914
+    SHWTC is 220,5 RelativeTo VJ
+    SJVHTP is -108,111 RelativeTo VWNDK
+    SKB is Between CTP and PHB
+    SKBT is -190,-8 RelativeTo RWTH
+    SKBT is Between JPC and GD
+    SKFTM is 163,230 RelativeTo WVG
+    SKFTM is -241,243 RelativeTo WMWJJ
+    SKFTM is 163,230 RelativeTo JSDJ
+    SKM is Between NPKSP and PQTW
+    SKN is at 13784,18042
+    SKQPS is 65,-174 RelativeTo VGJHF
+    SNKB is -346,-87 RelativeTo FVNV
+    SNKPKT is Between HDBV and CQR
+    SNNVC is 93,60 RelativeTo VBPJ
+    SNNVC is 78,52 RelativeTo TNHW
+    SNQKN is at 12893,18543
+    SNV is at 13629,18336
+    SPGGPN is Between WGT and CNJHP
+    SPVDTS is -233,-160 RelativeTo SHM
+    SPVDTS is -233,-160 RelativeTo VHJVW
+    SRDJ is at 13217,19182
+    SSFK is at 14297,13410
+    SSGM is at 13690,13730
+    SSVDD is Between GNWN and VSW
+    SSWHT is -246,139 RelativeTo QBFJGP
+    ST is Between FTCGJ and NF
+    ST is Between DDKQQ and KBQSRN
+    STNBN is 130,7 RelativeTo RGK
+    STRSQN is at 14172,12757
+    SVGPV is at 12975,18733
+    SVKT is at 12160,18673
+    SW is at 12440,19482
+    T is Between MKT and HPN
+    TB is at 13069,18861
+    TCSHC is Between GB and PNPDDK
+    TCSHC is -118,277 RelativeTo WBCPWT
+    TDBGVD is Between KWQHW and TWGS
+    TDBGVD is Between CDWNT and KWQHW
+    TDN is -7,179 RelativeTo TPWJJP
+    TDN is -7,179 RelativeTo HKNQ
+    TDRNG is 156,-29 RelativeTo WV
+    TF is Between DCTDHT and VKCKHJ
+    TFKFT is at 13013,18545
+    TG is at 13053,17959
+    TGJTQH is Between KMB and WC
+    TGWJ is Between GNKQRJ and SNR
+    TGWJ is -285,177 RelativeTo PKC
+    THSTBK is at 12800,18978
+    TJ is 404,-108 RelativeTo FCGH
+    TJ is Between DWD and JHM
+    TJC is Between GF and FNHQ
+    TJQN is -133,268 RelativeTo KCSRJJ
+    TP is Between CTP and NPKSP
+    TPCC is at 13735,19025
+    TPWJJP is -62,93 RelativeTo GJ
+    TQC is at 12903,13798
+    TQMF is at 14228,13674
+    TRBQCT is -22,-133 RelativeTo NVV
+    TRCCP is Between DBP and HVKWB
+    TSCPP is at 15431,13864
+    TTPFPV is at 12753,18252
+    TV is Between FPB and PRQRTP
+    TV is Between PRQRTP and JCWDT
+    TVB is at 13365,17970
+    TWCHCD is at 12929,19128
+    TWD is at 15082,13970
+    TWSMT is at 12124,18521
+    TWSMW is 11,-60 RelativeTo RDK
+    V is Between TWVJ and NCNWGB
+    V is 82,-13 RelativeTo WKGVT
+    VBQ is 18,144 RelativeTo FRFQRB
+    VFGMFQ is -121,-154 RelativeTo PJ
+    VFJ is at 13375,18128
+    VFSBQ is at 13771,13087
+    VHJDF is 451,-142 RelativeTo JVR
+    VHV is -14,-160 RelativeTo TBB
+    VJHW is at 12804,18977
+    VJSH is at 14109,14170
+    VKCKHJ is Between WT and RVKCJP
+    VKJVBQ is Between CQQJQ and PDQRNG
+    VKWC is at 13863,15036
+    VM is at 13132,19033
+    VMG is Between RR and MSQT
+    VMQFJF is Between PQTW and NPKSP
+    VMQNPV is -59,-86 RelativeTo QHJH
+    VNVRQ is Between GB and PNPDDK
+    VNVRQ is 419,233 RelativeTo WB
+    VPBNC is at 14066,13275
+    VQMKWN is -85,-42 RelativeTo NTJJFK
+    VRPRGS is -20,-62 RelativeTo DVPC
+    VSW is Between FCN and NTJJFK
+    VT is -136,-121 RelativeTo FPTTP
+    VT is 296,0 RelativeTo MCSB
+    VTKT is at 13540,13218
+    VVCVNP is -409,-61 RelativeTo DDKQQ
+    VVCVNP is -71,12 RelativeTo DW
+    VVGCJ is at 12849,18278
+    VVND is Between PTK and VKJVBQ
+    VVND is Between PTK and RM
+    VVPVV is Between HSBPQB and RDBQG
+    VVPVV is Between JHTQWK and GWWGHV
+    VVR is at 13749,13788
+    VWGW is -11,60 RelativeTo GHWPG
+    VWNDK is -34,112 RelativeTo BCSMG
+    W is at 13592,18321
+    WB is -87,-74 RelativeTo PS
+    WBCN is 39,6 RelativeTo TKK
+    WBCN is Between VMG and KNVDH
+    WBCPWT is Between CMGDPF and FBQKWV
+    WBFNNK is -50,230 RelativeTo BT
+    WBK is Between VJ and QKBQ
+    WBK is Between QKBQ and MGPH
+    WBS is 161,-205 RelativeTo PTQJWM
+    WBSF is 92,194 RelativeTo DR
+    WC is -145,-184 RelativeTo NTWC
+    WCPBJP is -166,258 RelativeTo WTNBVB
+    WDCMW is at 12750,18515
+    WDKTF is Between FWT and WDJ
+    WDNSR is at 12341,18425
+    WF is at 14082,13789
+    WFDJ is -187,-165 RelativeTo BJ
+    WFDJ is 95,-88 RelativeTo NVH
+    WFWQFQ is 65,-111 RelativeTo DCFB
+    WFWQFQ is 65,-111 RelativeTo KWGR
+    WG is -151,0 RelativeTo QDWKJM
+    WGRQN is 67,155 RelativeTo FBQKWV
+    WHH is Between SV and WWNSGS
+    WHMCF is at 12900,19050
+    WJWW is 34,40 RelativeTo RVCS
+    WJWW is Between MKVB and KHRRG
+    WKGTH is Between DCTDHT and BBDTK
+    WKHTF is 72,-62 RelativeTo GKHC
+    WKMQFV is 35,33 RelativeTo RNW
+    WMDB is -69,47 RelativeTo DBHP
+    WMDB is -69,47 RelativeTo RPRPP
+    WMQR is at 14967,14088
+    WN is at 13677,17981
+    WQBW is at 13125,18044
+    WQKB is at 14101,13500
+    WQMPWD is Between BJD and WFR
+    WQMQ is at 13510,18718
+    WRSBC is 170,-46 RelativeTo MRNKBF
+    WRSNB is Between QWWNMT and GHFJM
+    WS is at 12902,18237
+    WSCN is 82,-231 RelativeTo WWSWQ
+    WSCT is -100,-279 RelativeTo JGW
+    WSCT is -100,-279 RelativeTo GG
+    WSDDV is 151,0 RelativeTo CJKS
+    WSGQFP is at 13036,18571
+    WSHB is -130,-7 RelativeTo VGTSJ
+    WSNR is -122,111 RelativeTo SGQ
+    WTD is Between TJC and CJG
+    WTD is Between JTF and CJG
+    WVG is 73,221 RelativeTo PJRR
+    WVMKDG is at 12340,18285
+    WW is 119,-199 RelativeTo DGTHPH
+    WWDHKS is -237,41 RelativeTo HW
+    WWRB is -170,-114 RelativeTo NM
+  Location of SHOVEL is 13048,18671

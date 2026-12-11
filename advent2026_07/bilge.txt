@@ -5,770 +5,3228 @@ Processing contents of Example.txt
   updating dependencies for D
   updating dependencies for E
   updating dependencies for H
-  updating dependencies for F
   updating dependencies for C
   updating dependencies for F
-  updating dependencies for E
+  updating dependencies for F
+  updating dependencies for B
   updating dependencies for D
   updating dependencies for C
   updating dependencies for SHOVEL
-  updating dependencies for B
+  updating dependencies for E
   Location map:
-    A is at 10606,13707
-    B is at 10623,13546
-    C is at 10410,13777
-    D is at 10501,13717
-    E is at 10379,13888
-    F is at 9960,13817
-    G is 0,0 RelativeTo H
-    SHOVEL is at 10185,13797
+    A:
+      is at 10606,13707
+      these locations depend on me: B
+    B:
+      is at 10623,13546
+      these locations depend on me: D
+    C:
+      is at 10410,13777
+      these locations depend on me: SHOVEL
+    D:
+      is at 10501,13717
+      these locations depend on me: C
+    E:
+      is at 10379,13888
+      these locations depend on me: D
+    F:
+      is at 9960,13817
+      these locations depend on me: SHOVEL
+    G:
+      is lost
+      is 0,0 Relative To H
+      no locations depend on me
+    H:
+      is lost
+      these locations depend on me: G
+    SHOVEL:
+      is at 10185,13797
+      no locations depend on me
   Location of SHOVEL is 10185,13797
 Processing contents of Input.txt
   Location map:
-    B is at 12802,18167
-    BB is at 12760,18551
-    BBDTK is Between NF and FTCGJ
-    BBJR is at 13052,18206
-    BBST is Between FPB and DP
-    BBST is Between DP and FQM
-    BBVQCN is 240,89 RelativeTo WBSF
-    BBVQVK is at 12221,18469
-    BC is -185,-4 RelativeTo PSHQR
-    BD is -157,-84 RelativeTo NP
-    BFBCNS is at 12486,18540
-    BFNWH is at 12736,19304
-    BFRTGH is Between FJGWF and WVG
-    BFRTGH is Between FJGWF and QRN
-    BFSNM is Between PNMN and HKGRMH
-    BFSNM is Between DGTHPH and MMSCT
-    BGR is -87,-74 RelativeTo PS
-    BHMV is at 14762,14087
-    BHPJK is at 15063,13958
-    BHQW is Between TBHDM and PGWF
-    BJD is 87,-165 RelativeTo WSMWK
-    BJMP is at 12730,18413
-    BJPW is at 13330,18755
-    BJQ is Between WCPBJP and GHH
-    BKS is at 12941,14069
-    BKVFCQ is at 14905,13782
-    BM is Between CMGDPF and PT
-    BMQ is at 12933,18195
-    BMT is at 12790,18622
-    BN is -235,33 RelativeTo NSJC
-    BNJCCG is at 13629,12828
-    BNJQJ is at 12720,18108
-    BNVTH is at 14503,14578
-    BPH is -14,-160 RelativeTo TBB
-    BPKD is at 13277,18405
-    BQN is at 14507,13247
-    BRGWNR is Between HPSQ and KVBR
-    BRGWNR is Between HPSQ and HB
-    BVDQHK is Between FC and KGH
-    BVQ is at 14144,13358
-    BW is 269,-157 RelativeTo KNSH
-    BWRJQR is at 12226,18281
-    C is at 12745,18904
-    CBCQ is Between FHTR and WWSWQ
-    CCRP is at 14103,13223
-    CCVGQ is at 12142,18597
-    CD is -118,-127 RelativeTo FKP
-    CDC is 121,-35 RelativeTo RGBP
-    CDC is 121,-35 RelativeTo MFB
-    CDV is at 14481,13784
-    CDWNT is 77,-156 RelativeTo DVNHS
-    CFTBTW is at 14286,12485
-    CFWQHH is at 13096,18646
-    CGC is at 12997,18138
-    CGT is 176,-330 RelativeTo DHVJ
-    CGWB is 10,37 RelativeTo HQTCBG
-    CHGVKQ is at 12342,18514
-    CHHS is Between GGKR and RVJSDV
-    CHN is Between GT and TSWT
-    CJHVJJ is Between STNBN and VGTSJ
-    CMGDPF is -67,-155 RelativeTo FG
-    CMHMHM is Between SSFK and KTKW
-    CMQSB is Between VJDHS and SHJ
-    CMQSB is Between WDKTF and VJDHS
-    CNJHP is -135,-117 RelativeTo KNBHNN
-    CPG is at 13140,18546
-    CQ is at 12865,18228
-    CQR is Between RTHJSW and RTMWSW
-    CQR is Between RSVFD and WV
-    CQWQ is at 14943,13766
-    CR is Between JFFB and JQRJD
-    CRDSK is at 13076,18992
-    CRJ is Between GN and MRTPPB
-    CRJ is 31,-77 RelativeTo KBQSRN
-    CS is at 12966,18317
-    CSKFSP is 1,62 RelativeTo MSJCMK
-    CSRRJ is at 13525,14119
-    CT is Between CQB and NG
-    CT is Between SM and NG
-    CTJDG is Between CHHS and HF
-    CTJDG is -313,-70 RelativeTo RSQ
-    CTQ is 68,120 RelativeTo KQT
-    CTQ is 68,120 RelativeTo KWGR
-    CTSM is at 12958,19206
-    CV is 117,266 RelativeTo RSDPHR
-    CV is Between DGQ and FHSS
-    CVQBMK is 71,56 RelativeTo WSR
-    D is Between JDDDC and MFB
-    D is 56,-23 RelativeTo NCDJSR
-    DBB is -55,130 RelativeTo NSQ
-    DBNGGS is 135,117 RelativeTo WGT
-    DBP is Between TFBGR and TVJ
-    DBP is Between HW and NS
-    DC is 72,-75 RelativeTo QFKQ
-    DC is -103,229 RelativeTo DR
-    DCNRS is -4,-125 RelativeTo DTQHT
-    DCTDHT is Between HMCSW and WHFH
-    DCTJF is Between BRJTB and QFGDC
-    DCTJF is -38,-119 RelativeTo RF
-    DDTM is 265,-20 RelativeTo TSPW
-    DDTM is -252,42 RelativeTo HNCNBB
-    DDTTM is Between HCMH and CHRC
-    DDTTM is -219,-46 RelativeTo VPC
-    DFV is Between KWGR and PFDDST
-    DG is 146,-87 RelativeTo WHFH
-    DGC is at 12961,18990
-    DGJ is 33,-145 RelativeTo KNVDH
-    DGJ is Between HFDNG and GWGS
-    DGKFK is at 12801,18914
-    DGSDBC is at 13135,18448
-    DGSJ is -139,84 RelativeTo TN
-    DH is at 13457,18541
-    DHJQQ is at 13136,13840
-    DHK is at 14999,13649
-    DJJ is Between BJ and SKM
-    DJJ is Between BS and JD
-    DKPFW is at 13156,13546
-    DM is at 13395,18494
-    DMT is -31,-57 RelativeTo DDCC
-    DMT is -31,-57 RelativeTo DGTHPH
-    DPC is Between GHWPG and TWSMW
-    DPKHNN is at 13121,18609
-    DQMBPN is at 12986,19464
-    DQTB is 59,-194 RelativeTo RHWGVQ
-    DS is Between DVC and KG
-    DS is 119,-123 RelativeTo PBJD
-    DV is Between WFJ and PFSB
-    DV is 11,135 RelativeTo PDPR
-    DVC is 82,-13 RelativeTo WKGVT
-    DVSKSF is Between TDWJJJ and GDHCWJ
-    DWD is -170,-114 RelativeTo NM
-    DWPQ is -269,157 RelativeTo NV
-    DWRCHR is Between WG and CJKS
-    F is at 13979,17834
-    FBBK is Between GRWM and HWWM
-    FBBK is Between GRWM and MHSMPP
-    FBHJVW is 59,86 RelativeTo NPKDR
-    FCHP is at 13056,18323
-    FCN is 85,42 RelativeTo DMRV
-    FDTNC is -53,126 RelativeTo SM
-    FDTNC is -53,126 RelativeTo CR
-    FGBF is Between CBCQ and PFDDST
-    FGBF is 115,-59 RelativeTo SJKCDG
-    FGMJWG is Between GQF and KBMKP
-    FGMJWG is Between KSJPN and KBMKP
-    FHQ is at 12885,18118
-    FHSS is -87,165 RelativeTo WFR
-    FHTR is -82,231 RelativeTo FVNV
-    FJDM is -38,-119 RelativeTo RF
-    FJDM is Between TVJ and TFBGR
-    FJGWF is Between HFTC and TKK
-    FJHNV is at 13587,15049
-    FJJTVR is Between WR and GCFPG
-    FKFD is -250,-241 RelativeTo TNHW
-    FMCK is -284,43 RelativeTo FBQKWV
-    FMHD is 98,65 RelativeTo RVJSDV
-    FMT is -118,47 RelativeTo CTP
-    FMWJ is Between SFQC and TN
-    FMWJ is Between TN and WRSS
-    FNB is at 13145,18475
-    FNHQ is 252,109 RelativeTo RMWQSJ
-    FNVWMT is 153,-150 RelativeTo FC
-    FP is Between VHV and SJVHTP
-    FP is Between HGF and RGCPR
-    FPP is Between DWRCHR and JDJWB
-    FPP is Between WR and JDJWB
-    FPTTP is Between QVJRJ and BQHK
-    FQ is at 13567,18485
-    FQFM is at 14930,14063
-    FQM is at 14645,12927
-    FQT is at 14800,13869
-    FR is at 13932,13941
-    FSGGR is -118,-127 RelativeTo FKP
-    FSJQGJ is at 13885,13433
-    FSMCN is Between QVJRJ and BQHK
-    FT is at 12629,18632
-    FTHHN is -285,177 RelativeTo PKC
-    FTMC is -70,119 RelativeTo KJJWJ
-    FTSFRG is at 14793,14005
-    FVPF is Between BHG and MBGTH
-    FVPF is Between MNQKPN and CQNFT
-    FVWSHQ is Between CKW and BGR
-    FVWSHQ is Between SPGGPN and CKW
-    FW is at 13555,18635
-    FWHF is -100,71 RelativeTo WT
-    FWHF is -100,71 RelativeTo GCHT
-    G is at 12620,19230
-    GC is Between KVVKMB and WWDHKS
-    GCGBJB is at 12893,18388
-    GCQSQ is at 12931,19106
-    GCRHDP is at 13505,18585
-    GDPBG is at 12861,19384
-    GFHR is at 14162,13699
-    GFWTB is at 14089,13509
-    GG is 106,-265 RelativeTo WTNQP
-    GGKR is -98,-65 RelativeTo CVHCV
-    GGWKM is at 12973,18580
-    GHQSN is at 12503,19453
-    GHV is -247,-172 RelativeTo CVFR
-    GJ is Between VHJVW and FJJTVR
-    GJ is -311,-359 RelativeTo FDHB
-    GK is at 15650,14162
-    GKHC is -287,63 RelativeTo WKMQFV
-    GKQBKK is -59,194 RelativeTo JJ
-    GKRDK is -320,61 RelativeTo VD
-    GM is 81,35 RelativeTo JHTQWK
-    GMCHJ is Between GWHGFM and HRKR
-    GMVN is at 14714,13707
-    GMWN is Between NHMV and HFMSBR
-    GMWN is Between FD and NHMV
-    GN is Between PB and BT
-    GNDSBC is at 13087,18337
-    GNGVQ is Between FMHD and CVHCV
-    GNKQRJ is Between VGJHF and MTF
-    GNKQRJ is 54,73 RelativeTo FHD
-    GP is 235,-33 RelativeTo PQD
-    GPHTRT is Between WSR and TNNK
-    GPHTRT is 35,33 RelativeTo RNW
-    GPHTRT is Between JSS and PF
-    GPTWGJ is Between QFGDC and BRJTB
-    GPTWGJ is 215,88 RelativeTo QFF
-    GQF is at 14581,13928
-    GQWQR is at 12937,18529
-    GR is at 12979,18368
-    GS is 165,-4 RelativeTo VK
-    GSD is at 12808,18967
-    GVG is at 14691,13652
-    GVPR is Between TF and FSGGR
-    GVPR is Between CM and CJ
-    GW is at 13210,18131
-    GWHD is 72,-75 RelativeTo QFKQ
-    GWHD is 39,307 RelativeTo CTVN
-    GWHGFM is at 14869,14316
-    GWS is Between FSGT and VFGMFQ
-    GWS is Between GNWN and FSGT
-    GWWGHV is -81,-35 RelativeTo VWJJK
-    H is at 12960,18630
-    HB is Between SQKNG and WJMK
-    HBBGPV is at 14401,13049
-    HBK is Between CJ and CM
-    HBT is at 12701,18553
-    HBWNDH is Between GHV and HJMKM
-    HBWNDH is Between HJMKM and NMPHGB
-    HC is at 12213,18458
-    HCBB is at 13802,13561
-    HDBV is -132,22 RelativeTo JNSCJ
-    HDBV is -132,22 RelativeTo BDK
-    HDPFKB is Between PSHQR and MSJCMK
-    HF is Between GM and VWJJK
-    HFMSBR is Between TWC and SKB
-    HGR is at 13328,18670
-    HHDRQV is Between NRSJPR and JW
-    HHDRQV is -96,-220 RelativeTo HVWP
-    HKBMRH is at 13062,18838
-    HM is Between CGT and VBQ
-    HM is Between JMN and VBQ
-    HMVTC is at 12662,18225
-    HPD is at 13412,18813
-    HPGGS is at 14211,13959
-    HQN is at 12976,19318
-    HRJJHQ is at 12984,19036
-    HRKR is Between WWNSGS and MJFKM
-    HRKR is Between BT and PB
-    HSBPQB is Between VWGW and RDK
-    HT is at 12767,18695
-    HTR is at 12871,18399
-    HTVVV is Between TDRNG and KWM
-    HTVVV is -33,-173 RelativeTo MMSCT
-    HVKWB is -225,156 RelativeTo HDMH
-    HVWP is -11,-214 RelativeTo MT
-    HWMQ is at 13569,13306
-    HWPHV is Between CKMK and JJS
-    HWPHV is Between HDPFKB and RFS
-    HWQNQT is -10,-37 RelativeTo GTSHJ
-    HWWM is 66,-110 RelativeTo JVR
-    J is at 12212,18529
-    JBB is at 14916,13673
-    JBDPF is at 13378,13710
-    JC is at 12824,18243
-    JCGBB is 116,281 RelativeTo CMHMHM
-    JCGBB is 116,281 RelativeTo RJCMM
-    JCSKRB is Between QCDMRN and CMMW
-    JCSKRB is 39,6 RelativeTo TKK
-    JDDDC is 261,-186 RelativeTo CQB
-    JDDGTC is at 15047,12942
-    JDKW is Between TWJV and KJNPV
-    JFFB is Between PTQJWM and RNTDNC
-    JG is Between QSCMF and HCMH
-    JG is Between WRSBC and WWRB
-    JGFDG is at 13135,18617
-    JGHBJR is Between PFNS and WHH
-    JGHBJR is Between PSHB and PFNS
-    JGJBQ is Between CWFW and SWCN
-    JGJBQ is Between NRTCQN and QSCMF
-    JGQKTG is Between GTSHJ and CGWB
-    JGW is -243,110 RelativeTo KKTJ
-    JH is at 13096,18384
-    JHH is Between HNJ and WQG
-    JHH is Between X and WQG
-    JHM is at 15189,12874
-    JJH is at 13618,13264
-    JJN is at 13553,13911
-    JJNV is Between BN and PQD
-    JJNV is 189,-136 RelativeTo KHQD
-    JJS is 193,174 RelativeTo HVSF
-    JK is at 14793,13830
-    JKG is at 12770,18949
-    JM is Between WSCN and FVNV
-    JM is 5,-7 RelativeTo SNR
-    JMBJDB is at 13084,18366
-    JMCGT is at 14703,14130
-    JNSCJ is Between JJ and DQTB
-    JP is at 13091,18667
-    JPQMNG is at 12729,18750
-    JQRJD is 77,-156 RelativeTo DVNHS
-    JSM is at 13437,13554
-    JT is -291,-155 RelativeTo GTPSC
-    JT is -291,-155 RelativeTo HFDNG
-    JTD is at 13718,12438
-    JTF is Between DVMG and BHQW
-    JTN is at 13093,18895
-    JV is at 12791,18576
-    JWSS is -121,-154 RelativeTo PJ
-    JWSS is Between WBS and WHKDBS
-    K is at 12200,18635
-    KB is at 12231,18093
-    KBMKP is Between WJWW and QJPNSR
-    KBP is Between CCPQNB and GSS
-    KC is at 13814,12971
-    KCBC is at 15594,13872
-    KCBPH is 111,70 RelativeTo HW
-    KCSRJJ is Between NMBB and JGQKTG
-    KF is at 12233,18633
-    KFKSPH is at 12692,18448
-    KG is Between BBDTK and DBHP
-    KGH is -153,150 RelativeTo MS
-    KH is Between VRJD and RPQSGT
-    KH is Between HVKWB and HN
-    KHRRG is Between FMPMB and QPHFW
-    KJNKQ is -70,119 RelativeTo KJJWJ
-    KK is 93,115 RelativeTo VT
-    KK is 93,115 RelativeTo T
-    KKNM is Between MBGTH and BHG
-    KKNM is -363,47 RelativeTo RM
-    KKTJ is 117,172 RelativeTo MJ
-    KM is at 12837,18225
-    KNKCDG is Between JPC and GD
-    KP is at 12944,18367
-    KPWMRM is Between QB and RWCS
-    KPWMRM is Between QTDDH and QB
-    KQT is 27,253 RelativeTo CWBS
-    KQT is Between TNNK and WSR
-    KRP is Between HVSF and NC
-    KRP is 170,-46 RelativeTo MRNKBF
-    KRPCR is Between MKKRG and KCBC
-    KRPCR is Between DWPQ and KNSH
-    KSVGGJ is at 14113,13749
-    KTF is at 13615,14453
-    KTKKSF is 262,137 RelativeTo NJWP
-    KTKW is 92,-157 RelativeTo TCWVWF
-    KTP is 152,-145 RelativeTo VGJHF
-    KVBR is Between WMQR and TJRVD
-    KVC is Between PSMSK and GWGS
-    KVC is Between PSMSK and SSVDD
-    KVGGC is Between TJQN and TWGS
-    KVVKMB is at 13966,15066
-    KW is 225,-156 RelativeTo HN
-    M is -86,-291 RelativeTo QPNM
-    M is -110,47 RelativeTo HBK
-    MBNFBC is Between RKCN and GKRDK
-    MBNFBC is Between GNGVQ and GKRDK
-    MC is at 12268,18159
-    MCFTP is -206,171 RelativeTo CMMW
-    MCHDG is at 13752,14926
-    MCTF is at 12166,18786
-    MDNDGC is 155,-59 RelativeTo VMQFJF
-    MDNDGC is 155,-59 RelativeTo PSHB
-    MF is Between FNVWMT and MS
-    MF is Between FWT and WDJ
-    MG is at 12993,18852
-    MGPH is Between RWCS and BVDQHK
-    MHJWBQ is 119,-123 RelativeTo PBJD
-    MHJWBQ is -86,-291 RelativeTo QPNM
-    MHKH is -141,3 RelativeTo HPN
-    MHRPS is Between TTVB and KHQD
-    MHRPS is Between BDK and TTVB
-    MHSMPP is Between GP and NSJC
-    MJ is Between QVJ and KVGGC
-    MJDG is at 15040,14024
-    MJFKCD is Between FSPS and VBJ
-    MJFKCD is Between TJRVD and FSPS
-    MJT is -7,8 RelativeTo MFFS
-    MJT is -7,8 RelativeTo RFPJTC
-    MKFC is 145,184 RelativeTo KMB
-    MKKRG is Between MFFS and GMCHJ
-    MKT is -313,-70 RelativeTo RSQ
-    MKVB is 106,-265 RelativeTo WTNQP
-    MKWT is at 14930,13642
-    MMGC is Between RD and SWGFD
-    MMGC is 134,74 RelativeTo FB
-    MPFWW is Between JSRTPF and MMGC
-    MPFWW is Between NBH and JSRTPF
-    MPWJ is 166,-258 RelativeTo GHH
-    MQBPNW is at 13186,17639
-    MQJ is at 14527,14055
-    MQTHC is at 13202,18754
-    MRJ is at 13832,18073
-    MRTPPB is 176,-330 RelativeTo DHVJ
-    MSJCMK is 185,4 RelativeTo KKHCBG
-    MSQT is Between GS and VTFNW
-    MT is Between RGK and FKTSB
-    MT is Between JHRWP and BKV
-    MTF is Between HNJ and HKK
-    MTF is -152,145 RelativeTo WVQVFB
-    MTWKT is Between MKFC and NTWC
-    MWNH is Between JCWDT and DPTN
-    MWNH is -34,112 RelativeTo BCSMG
-    N is at 13188,18516
-    NB is at 13012,18225
-    NC is -193,-174 RelativeTo CKMK
-    NCM is 168,-32 RelativeTo GDPJH
-    NCNWGB is Between JGQKTG and DCWFHB
-    NDV is at 12529,18514
-    NFNM is -79,26 RelativeTo VHJDF
-    NFNM is -79,26 RelativeTo WRSNB
-    NGMHW is at 12881,18306
-    NH is at 11875,18791
-    NHQCG is Between JHRWP and BKV
-    NHQCG is Between FSMCN and QCQ
-    NJ is Between WSHB and RGK
-    NJFDKN is at 14594,14111
-    NKVFTM is at 12468,18923
-    NMBB is Between NCM and NVH
-    NMK is Between DKMB and NJ
-    NMK is Between DKMB and RNJGJS
-    NMPHGB is Between FHSS and WSMWK
-    NNHQS is 168,-32 RelativeTo GDPJH
-    NNHQS is Between CQNFT and MNQKPN
-    NNJNDN is at 14088,14385
-    NP is Between KJNKQ and KSVGGJ
-    NQMDVV is 78,86 RelativeTo NGGW
-    NQMDVV is Between RGCPR and HGF
-    NR is Between QWWNMT and GHFJM
-    NR is Between GCHT and BPH
-    NRGF is at 15096,13857
-    NRRQK is 116,-76 RelativeTo FCND
-    NRTCQN is 252,109 RelativeTo RMWQSJ
-    NS is 39,307 RelativeTo CTVN
-    NSW is Between RPRNTR and RGRH
-    NSW is Between CHRC and RPRNTR
-    NT is at 12838,19005
-    NTRQKK is 404,-108 RelativeTo FCGH
-    NTT is at 14085,13817
-    NTTV is Between HFQQCC and DDCC
-    NTTV is Between TRBQCT and HFQQCC
-    NVDCC is at 12799,18477
-    NVFCT is -198,42 RelativeTo GCFPG
-    NVFCT is -198,42 RelativeTo QJFGDW
-    NVV is Between GFWTB and VBPJ
-    NWFKMG is -194,-78 RelativeTo VTCSK
-    NWFKMG is Between KSJPN and TGJTQH
-    P is Between WWKJP and NTFFKP
-    P is Between CHN and SHT
-    PBHMT is 13,196 RelativeTo HCMH
-    PBR is 122,-111 RelativeTo FGR
-    PBSVJ is at 14827,13829
-    PC is at 13880,18890
-    PDPSMB is Between BJQ and VKFTKM
-    PDPSMB is Between DVPC and VKFTKM
-    PF is -279,-275 RelativeTo GF
-    PF is -279,-275 RelativeTo CD
-    PFB is at 13190,13264
-    PFDDST is Between SSWHT and SGRVN
-    PFNS is 59,-50 RelativeTo NPCBCF
-    PFRS is at 13226,18295
-    PFSB is 10,-296 RelativeTo VRJD
-    PGWF is Between HQTCBG and HWQNQT
-    PGWF is Between JQ and RDMVNW
-    PHB is 118,-47 RelativeTo KGWMHP
-    PHS is at 15114,13588
-    PHWJQT is Between MTWKT and QCQ
-    PHWJQT is -190,-8 RelativeTo RWTH
-    PJMJR is at 13939,13009
-    PKDQ is 105,-289 RelativeTo GFHCPB
-    PKDQ is -71,12 RelativeTo DW
-    PKGK is 56,-23 RelativeTo NCDJSR
-    PKGK is 205,-343 RelativeTo HNJ
-    PKJDJ is at 14227,13207
-    PMTPM is at 14790,13576
-    PNK is at 13393,18253
-    PNMN is Between KTKKSF and DCNRS
-    PNVSR is at 13736,18011
-    PPB is at 12595,18598
-    PPPSD is at 13667,13222
-    PS is Between SC and SJVHTP
-    PSQH is at 13285,12640
-    PT is Between SHWTC and NJKN
-    PT is Between NJKN and VBJ
-    PTRTC is -194,-78 RelativeTo VTCSK
-    PV is -198,-176 RelativeTo RNPMK
-    PVCW is 34,40 RelativeTo RVCS
-    Q is at 13107,18490
-    QBFJGP is -103,258 RelativeTo RKKV
-    QCBND is Between KSBB and RGPGVR
-    QCBND is Between GT and TSWT
-    QDKDV is Between RHHJ and DBVQNV
-    QDKDV is Between VMQNPV and NPKDR
-    QF is at 12948,18844
-    QG is Between KGWMHP and FMT
-    QJ is at 12863,18416
-    QJFGDW is Between CMFTP and WQMPWD
-    QNGV is Between DG and PKTSGB
-    QNGV is Between PKTSGB and KBP
-    QNQ is at 15364,14005
-    QP is at 13615,13675
-    QQ is at 12901,19222
-    QR is at 14180,14019
-    QRN is at 13543,12790
-    QSDPD is Between HNCNBB and WRSNB
-    QSMPQ is 11,185 RelativeTo VRPRGS
-    QSMPQ is 11,185 RelativeTo KTKW
-    QSSQ is at 14617,12970
-    QT is -243,54 RelativeTo WBSF
-    QT is -243,54 RelativeTo HPN
-    QTDDH is 105,-289 RelativeTo GFHCPB
-    QTFJ is at 13003,18695
-    QVJ is -185,117 RelativeTo HKNQ
-    QVP is at 14772,14073
-    QW is at 13237,18494
-    QWGB is at 12688,17856
-    R is at 12877,18643
-    RBR is at 12481,18872
-    RBWFS is Between NHQCG and JDDGTC
-    RCTJHQ is at 13433,18415
-    RD is at 15630,13824
-    RDMVNW is Between HDMH and KW
-    RDQHHQ is at 12802,18755
-    RFCTS is at 14613,14255
-    RFKQT is -165,4 RelativeTo VTFNW
-    RFPJTC is -201,-66 RelativeTo DBB
-    RGBP is Between TWVJ and NCNWGB
-    RGPGVR is 134,74 RelativeTo FB
-    RGRH is Between PCPCCF and BKVFCQ
-    RHGFHC is at 13343,18490
-    RHHJ is -119,-306 RelativeTo RTMWSW
-    RJCMM is Between DVMG and BHQW
-    RK is at 13399,18326
-    RKCN is at 14076,14215
-    RM is -179,336 RelativeTo CMCGWB
-    RMJ is Between KNBHNN and DBNGGS
-    RMJ is Between DCFB and JMN
-    RNJGJS is at 14925,14154
-    RNNSQJ is Between VKWC and GC
-    RNNSQJ is Between TDWJJJ and GDHCWJ
-    RNPMK is Between BD and RPH
-    RNQ is at 12793,18519
-    RNTBCM is at 14384,13563
-    RNTDNC is -161,205 RelativeTo WHKDBS
-    RPC is at 13186,17581
-    RPH is Between VQMKWN and DMRV
-    RPQSGT is -10,296 RelativeTo WFJ
-    RPRPP is Between NRSJPR and JW
-    RR is at 13448,13819
-    RRBD is -117,-1 RelativeTo JQ
-    RRBD is Between FGR and WSNR
-    RRJ is at 14767,13830
-    RS is at 14669,13852
-    RSVFD is -156,29 RelativeTo KWM
-    RTFPPD is at 12489,18577
-    RTHJSW is 119,306 RelativeTo DBVQNV
-    RVCCDQ is Between TSPW and JSDJ
-    RVCCDQ is Between PDQRNG and CQQJQ
-    RVGF is at 13229,18781
-    RVKCJP is Between WWKJP and NTFFKP
-    RVSJ is Between CV and PN
-    RVSJ is Between PN and SHT
-    S is at 12410,18438
-    SDK is 400,-66 RelativeTo HHDRQV
-    SFCMN is at 12874,18474
-    SFQC is at 13629,13713
-    SFSGW is at 14355,12631
-    SGRVN is Between CJHVJJ and HMCSW
-    SHDDC is at 12187,18442
-    SHJ is 116,-76 RelativeTo FCND
-    SHKRF is at 13025,18269
-    SHM is Between HKGRMH and FD
-    SHOVEL is at 13048,18671
-    SHVBSB is at 14871,13914
-    SHWTC is 220,5 RelativeTo VJ
-    SJVHTP is -108,111 RelativeTo VWNDK
-    SKB is Between CTP and PHB
-    SKBT is -190,-8 RelativeTo RWTH
-    SKBT is Between JPC and GD
-    SKFTM is 163,230 RelativeTo WVG
-    SKFTM is -241,243 RelativeTo WMWJJ
-    SKFTM is 163,230 RelativeTo JSDJ
-    SKM is Between NPKSP and PQTW
-    SKN is at 13784,18042
-    SKQPS is 65,-174 RelativeTo VGJHF
-    SNKB is -346,-87 RelativeTo FVNV
-    SNKPKT is Between HDBV and CQR
-    SNNVC is 93,60 RelativeTo VBPJ
-    SNNVC is 78,52 RelativeTo TNHW
-    SNQKN is at 12893,18543
-    SNV is at 13629,18336
-    SPGGPN is Between WGT and CNJHP
-    SPVDTS is -233,-160 RelativeTo SHM
-    SPVDTS is -233,-160 RelativeTo VHJVW
-    SRDJ is at 13217,19182
-    SSFK is at 14297,13410
-    SSGM is at 13690,13730
-    SSVDD is Between GNWN and VSW
-    SSWHT is -246,139 RelativeTo QBFJGP
-    ST is Between FTCGJ and NF
-    ST is Between DDKQQ and KBQSRN
-    STNBN is 130,7 RelativeTo RGK
-    STRSQN is at 14172,12757
-    SVGPV is at 12975,18733
-    SVKT is at 12160,18673
-    SW is at 12440,19482
-    T is Between MKT and HPN
-    TB is at 13069,18861
-    TCSHC is Between GB and PNPDDK
-    TCSHC is -118,277 RelativeTo WBCPWT
-    TDBGVD is Between KWQHW and TWGS
-    TDBGVD is Between CDWNT and KWQHW
-    TDN is -7,179 RelativeTo TPWJJP
-    TDN is -7,179 RelativeTo HKNQ
-    TDRNG is 156,-29 RelativeTo WV
-    TF is Between DCTDHT and VKCKHJ
-    TFKFT is at 13013,18545
-    TG is at 13053,17959
-    TGJTQH is Between KMB and WC
-    TGWJ is Between GNKQRJ and SNR
-    TGWJ is -285,177 RelativeTo PKC
-    THSTBK is at 12800,18978
-    TJ is 404,-108 RelativeTo FCGH
-    TJ is Between DWD and JHM
-    TJC is Between GF and FNHQ
-    TJQN is -133,268 RelativeTo KCSRJJ
-    TP is Between CTP and NPKSP
-    TPCC is at 13735,19025
-    TPWJJP is -62,93 RelativeTo GJ
-    TQC is at 12903,13798
-    TQMF is at 14228,13674
-    TRBQCT is -22,-133 RelativeTo NVV
-    TRCCP is Between DBP and HVKWB
-    TSCPP is at 15431,13864
-    TTPFPV is at 12753,18252
-    TV is Between FPB and PRQRTP
-    TV is Between PRQRTP and JCWDT
-    TVB is at 13365,17970
-    TWCHCD is at 12929,19128
-    TWD is at 15082,13970
-    TWSMT is at 12124,18521
-    TWSMW is 11,-60 RelativeTo RDK
-    V is Between TWVJ and NCNWGB
-    V is 82,-13 RelativeTo WKGVT
-    VBQ is 18,144 RelativeTo FRFQRB
-    VFGMFQ is -121,-154 RelativeTo PJ
-    VFJ is at 13375,18128
-    VFSBQ is at 13771,13087
-    VHJDF is 451,-142 RelativeTo JVR
-    VHV is -14,-160 RelativeTo TBB
-    VJHW is at 12804,18977
-    VJSH is at 14109,14170
-    VKCKHJ is Between WT and RVKCJP
-    VKJVBQ is Between CQQJQ and PDQRNG
-    VKWC is at 13863,15036
-    VM is at 13132,19033
-    VMG is Between RR and MSQT
-    VMQFJF is Between PQTW and NPKSP
-    VMQNPV is -59,-86 RelativeTo QHJH
-    VNVRQ is Between GB and PNPDDK
-    VNVRQ is 419,233 RelativeTo WB
-    VPBNC is at 14066,13275
-    VQMKWN is -85,-42 RelativeTo NTJJFK
-    VRPRGS is -20,-62 RelativeTo DVPC
-    VSW is Between FCN and NTJJFK
-    VT is -136,-121 RelativeTo FPTTP
-    VT is 296,0 RelativeTo MCSB
-    VTKT is at 13540,13218
-    VVCVNP is -409,-61 RelativeTo DDKQQ
-    VVCVNP is -71,12 RelativeTo DW
-    VVGCJ is at 12849,18278
-    VVND is Between PTK and VKJVBQ
-    VVND is Between PTK and RM
-    VVPVV is Between HSBPQB and RDBQG
-    VVPVV is Between JHTQWK and GWWGHV
-    VVR is at 13749,13788
-    VWGW is -11,60 RelativeTo GHWPG
-    VWNDK is -34,112 RelativeTo BCSMG
-    W is at 13592,18321
-    WB is -87,-74 RelativeTo PS
-    WBCN is 39,6 RelativeTo TKK
-    WBCN is Between VMG and KNVDH
-    WBCPWT is Between CMGDPF and FBQKWV
-    WBFNNK is -50,230 RelativeTo BT
-    WBK is Between VJ and QKBQ
-    WBK is Between QKBQ and MGPH
-    WBS is 161,-205 RelativeTo PTQJWM
-    WBSF is 92,194 RelativeTo DR
-    WC is -145,-184 RelativeTo NTWC
-    WCPBJP is -166,258 RelativeTo WTNBVB
-    WDCMW is at 12750,18515
-    WDKTF is Between FWT and WDJ
-    WDNSR is at 12341,18425
-    WF is at 14082,13789
-    WFDJ is -187,-165 RelativeTo BJ
-    WFDJ is 95,-88 RelativeTo NVH
-    WFWQFQ is 65,-111 RelativeTo DCFB
-    WFWQFQ is 65,-111 RelativeTo KWGR
-    WG is -151,0 RelativeTo QDWKJM
-    WGRQN is 67,155 RelativeTo FBQKWV
-    WHH is Between SV and WWNSGS
-    WHMCF is at 12900,19050
-    WJWW is 34,40 RelativeTo RVCS
-    WJWW is Between MKVB and KHRRG
-    WKGTH is Between DCTDHT and BBDTK
-    WKHTF is 72,-62 RelativeTo GKHC
-    WKMQFV is 35,33 RelativeTo RNW
-    WMDB is -69,47 RelativeTo DBHP
-    WMDB is -69,47 RelativeTo RPRPP
-    WMQR is at 14967,14088
-    WN is at 13677,17981
-    WQBW is at 13125,18044
-    WQKB is at 14101,13500
-    WQMPWD is Between BJD and WFR
-    WQMQ is at 13510,18718
-    WRSBC is 170,-46 RelativeTo MRNKBF
-    WRSNB is Between QWWNMT and GHFJM
-    WS is at 12902,18237
-    WSCN is 82,-231 RelativeTo WWSWQ
-    WSCT is -100,-279 RelativeTo JGW
-    WSCT is -100,-279 RelativeTo GG
-    WSDDV is 151,0 RelativeTo CJKS
-    WSGQFP is at 13036,18571
-    WSHB is -130,-7 RelativeTo VGTSJ
-    WSNR is -122,111 RelativeTo SGQ
-    WTD is Between TJC and CJG
-    WTD is Between JTF and CJG
-    WVG is 73,221 RelativeTo PJRR
-    WVMKDG is at 12340,18285
-    WW is 119,-199 RelativeTo DGTHPH
-    WWDHKS is -237,41 RelativeTo HW
-    WWRB is -170,-114 RelativeTo NM
+    B:
+      is at 12802,18167
+      these locations depend on me: Q
+    BB:
+      is at 12760,18551
+      these locations depend on me: BFBCNS
+    BBDTK:
+      is lost
+      is Between FTCGJ and NF
+      these locations depend on me: KG WKGTH
+    BBJR:
+      is at 13052,18206
+      these locations depend on me: KP
+    BBST:
+      is lost
+      is Between DP and FPB
+      is Between DP and FQM
+      no locations depend on me
+    BBVQCN:
+      is lost
+      is 240,89 Relative To WBSF
+      no locations depend on me
+    BBVQVK:
+      is at 12221,18469
+      these locations depend on me: BWRJQR
+    BC:
+      is lost
+      is -185,-4 Relative To PSHQR
+      these locations depend on me: GVG
+    BCSMG:
+      is lost
+      these locations depend on me: MWNH VWNDK
+    BD:
+      is lost
+      is -157,-84 Relative To NP
+      these locations depend on me: RNPMK
+    BDK:
+      is lost
+      these locations depend on me: HDBV MHRPS
+    BFBCNS:
+      is at 12486,18540
+      these locations depend on me: WDNSR
+    BFNWH:
+      is at 12736,19304
+      these locations depend on me: GDPBG
+    BFRTGH:
+      is lost
+      is Between FJGWF and WVG
+      is Between FJGWF and QRN
+      no locations depend on me
+    BFSNM:
+      is lost
+      is Between HKGRMH and PNMN
+      is Between DGTHPH and MMSCT
+      no locations depend on me
+    BGR:
+      is lost
+      is -87,-74 Relative To PS
+      these locations depend on me: FVWSHQ
+    BHG:
+      is lost
+      these locations depend on me: FVPF KKNM
+    BHMV:
+      is at 14762,14087
+      no locations depend on me
+    BHPJK:
+      is at 15063,13958
+      no locations depend on me
+    BHQW:
+      is lost
+      is Between PGWF and TBHDM
+      these locations depend on me: JTF RJCMM
+    BJ:
+      is lost
+      these locations depend on me: DJJ WFDJ
+    BJD:
+      is lost
+      is 87,-165 Relative To WSMWK
+      these locations depend on me: WQMPWD
+    BJMP:
+      is at 12730,18413
+      these locations depend on me: HT
+    BJPW:
+      is at 13330,18755
+      these locations depend on me: TB
+    BJQ:
+      is lost
+      is Between GHH and WCPBJP
+      these locations depend on me: PDPSMB
+    BKS:
+      is at 12941,14069
+      these locations depend on me: CSRRJ
+    BKV:
+      is lost
+      these locations depend on me: MT NHQCG
+    BKVFCQ:
+      is at 14905,13782
+      these locations depend on me: RGRH
+    BM:
+      is lost
+      is Between CMGDPF and PT
+      no locations depend on me
+    BMQ:
+      is at 12933,18195
+      these locations depend on me: TFKFT
+    BMT:
+      is at 12790,18622
+      these locations depend on me: CFWQHH
+    BN:
+      is lost
+      is -235,33 Relative To NSJC
+      these locations depend on me: JJNV
+    BNJCCG:
+      is at 13629,12828
+      no locations depend on me
+    BNJQJ:
+      is at 12720,18108
+      these locations depend on me: WS
+    BNVTH:
+      is at 14503,14578
+      no locations depend on me
+    BPH:
+      is lost
+      is -14,-160 Relative To TBB
+      these locations depend on me: NR
+    BPKD:
+      is at 13277,18405
+      these locations depend on me: FNB
+    BQHK:
+      is lost
+      these locations depend on me: FPTTP FSMCN
+    BQN:
+      is at 14507,13247
+      no locations depend on me
+    BRGWNR:
+      is lost
+      is Between HPSQ and KVBR
+      is Between HB and HPSQ
+      no locations depend on me
+    BRJTB:
+      is lost
+      these locations depend on me: DCTJF GPTWGJ
+    BS:
+      is lost
+      these locations depend on me: DJJ QP
+    BT:
+      is lost
+      these locations depend on me: GN HRKR WBFNNK
+    BVDQHK:
+      is lost
+      is Between FC and KGH
+      these locations depend on me: MGPH
+    BVQ:
+      is at 14144,13358
+      no locations depend on me
+    BW:
+      is lost
+      is 269,-157 Relative To KNSH
+      these locations depend on me: RD
+    BWRJQR:
+      is at 12226,18281
+      these locations depend on me: HC
+    C:
+      is at 12745,18904
+      these locations depend on me: NT
+    CBCQ:
+      is lost
+      is Between FHTR and WWSWQ
+      these locations depend on me: FGBF
+    CCPQNB:
+      is lost
+      these locations depend on me: KBP RS
+    CCRP:
+      is at 14103,13223
+      no locations depend on me
+    CCVGQ:
+      is at 12142,18597
+      these locations depend on me: BBVQVK
+    CD:
+      is lost
+      is -118,-127 Relative To FKP
+      these locations depend on me: PF
+    CDC:
+      is lost
+      is 121,-35 Relative To RGBP
+      is 121,-35 Relative To MFB
+      no locations depend on me
+    CDV:
+      is at 14481,13784
+      no locations depend on me
+    CDWNT:
+      is lost
+      is 77,-156 Relative To DVNHS
+      these locations depend on me: TDBGVD
+    CFTBTW:
+      is at 14286,12485
+      no locations depend on me
+    CFWQHH:
+      is at 13096,18646
+      these locations depend on me: N
+    CGC:
+      is at 12997,18138
+      these locations depend on me: BMQ
+    CGT:
+      is lost
+      is 176,-330 Relative To DHVJ
+      these locations depend on me: HM
+    CGWB:
+      is lost
+      is 10,37 Relative To HQTCBG
+      these locations depend on me: JGQKTG
+    CHGVKQ:
+      is at 12342,18514
+      these locations depend on me: RBR
+    CHHS:
+      is lost
+      is Between GGKR and RVJSDV
+      these locations depend on me: CTJDG
+    CHN:
+      is lost
+      is Between GT and TSWT
+      these locations depend on me: P
+    CHRC:
+      is lost
+      these locations depend on me: DDTTM NSW
+    CJ:
+      is lost
+      these locations depend on me: GVPR HBK
+    CJG:
+      is lost
+      these locations depend on me: WTD
+    CJHVJJ:
+      is lost
+      is Between STNBN and VGTSJ
+      these locations depend on me: SGRVN
+    CJKS:
+      is lost
+      these locations depend on me: DWRCHR WSDDV
+    CKMK:
+      is lost
+      these locations depend on me: HWPHV NC
+    CKW:
+      is lost
+      these locations depend on me: FVWSHQ
+    CM:
+      is lost
+      these locations depend on me: GVPR HBK
+    CMCGWB:
+      is lost
+      these locations depend on me: RM
+    CMFTP:
+      is lost
+      these locations depend on me: QJFGDW WF
+    CMGDPF:
+      is lost
+      is -67,-155 Relative To FG
+      these locations depend on me: BM WBCPWT
+    CMHMHM:
+      is lost
+      is Between KTKW and SSFK
+      these locations depend on me: JCGBB
+    CMMW:
+      is lost
+      these locations depend on me: JCSKRB JJN MCFTP
+    CMQSB:
+      is lost
+      is Between SHJ and VJDHS
+      is Between VJDHS and WDKTF
+      no locations depend on me
+    CNJHP:
+      is lost
+      is -135,-117 Relative To KNBHNN
+      these locations depend on me: SPGGPN
+    CPG:
+      is at 13140,18546
+      these locations depend on me: WQMQ
+    CQ:
+      is at 12865,18228
+      these locations depend on me: BJMP
+    CQB:
+      is lost
+      these locations depend on me: CT JDDDC
+    CQNFT:
+      is lost
+      these locations depend on me: FVPF NNHQS
+    CQQJQ:
+      is lost
+      these locations depend on me: RVCCDQ VKJVBQ
+    CQR:
+      is lost
+      is Between RTHJSW and RTMWSW
+      is Between RSVFD and WV
+      these locations depend on me: SNKPKT
+    CQWQ:
+      is at 14943,13766
+      no locations depend on me
+    CR:
+      is lost
+      is Between JFFB and JQRJD
+      these locations depend on me: FDTNC
+    CRDSK:
+      is at 13076,18992
+      these locations depend on me: SVGPV
+    CRJ:
+      is lost
+      is Between GN and MRTPPB
+      is 31,-77 Relative To KBQSRN
+      no locations depend on me
+    CS:
+      is at 12966,18317
+      these locations depend on me: GCGBJB
+    CSKFSP:
+      is lost
+      is 1,62 Relative To MSJCMK
+      no locations depend on me
+    CSRRJ:
+      is at 13525,14119
+      no locations depend on me
+    CT:
+      is lost
+      is Between CQB and NG
+      is Between NG and SM
+      no locations depend on me
+    CTJDG:
+      is lost
+      is Between CHHS and HF
+      is -313,-70 Relative To RSQ
+      no locations depend on me
+    CTP:
+      is lost
+      these locations depend on me: FMT SKB TP
+    CTQ:
+      is lost
+      is 68,120 Relative To KQT
+      is 68,120 Relative To KWGR
+      no locations depend on me
+    CTSM:
+      is at 12958,19206
+      these locations depend on me: TWCHCD
+    CTVN:
+      is lost
+      these locations depend on me: GWHD NS
+    CV:
+      is lost
+      is 117,266 Relative To RSDPHR
+      is Between DGQ and FHSS
+      these locations depend on me: RVSJ
+    CVFR:
+      is lost
+      these locations depend on me: FSJQGJ GHV
+    CVHCV:
+      is lost
+      these locations depend on me: GGKR GNGVQ
+    CVQBMK:
+      is lost
+      is 71,56 Relative To WSR
+      no locations depend on me
+    CWBS:
+      is lost
+      these locations depend on me: KQT
+    CWFW:
+      is lost
+      these locations depend on me: JGJBQ PMTPM
+    D:
+      is at 10501,13717
+      no locations depend on me
+    DBB:
+      is lost
+      is -55,130 Relative To NSQ
+      these locations depend on me: RFPJTC
+    DBHP:
+      is lost
+      these locations depend on me: KG WMDB
+    DBNGGS:
+      is lost
+      is 135,117 Relative To WGT
+      these locations depend on me: RMJ
+    DBP:
+      is lost
+      is Between TFBGR and TVJ
+      is Between HW and NS
+      these locations depend on me: TRCCP
+    DBVQNV:
+      is lost
+      these locations depend on me: QDKDV RTHJSW
+    DC:
+      is lost
+      is 72,-75 Relative To QFKQ
+      is -103,229 Relative To DR
+      no locations depend on me
+    DCFB:
+      is lost
+      these locations depend on me: RMJ WFWQFQ
+    DCNRS:
+      is lost
+      is -4,-125 Relative To DTQHT
+      these locations depend on me: PNMN
+    DCTDHT:
+      is lost
+      is Between HMCSW and WHFH
+      these locations depend on me: TF WKGTH
+    DCTJF:
+      is lost
+      is Between BRJTB and QFGDC
+      is -38,-119 Relative To RF
+      no locations depend on me
+    DCWFHB:
+      is lost
+      these locations depend on me: NCNWGB
+    DDCC:
+      is lost
+      these locations depend on me: DMT NTTV
+    DDKQQ:
+      is lost
+      these locations depend on me: ST VVCVNP
+    DDTM:
+      is lost
+      is 265,-20 Relative To TSPW
+      is -252,42 Relative To HNCNBB
+      no locations depend on me
+    DDTTM:
+      is lost
+      is Between CHRC and HCMH
+      is -219,-46 Relative To VPC
+      no locations depend on me
+    DFV:
+      is lost
+      is Between KWGR and PFDDST
+      no locations depend on me
+    DG:
+      is lost
+      is 146,-87 Relative To WHFH
+      these locations depend on me: QNGV
+    DGC:
+      is at 12961,18990
+      these locations depend on me: GCQSQ
+    DGJ:
+      is lost
+      is 33,-145 Relative To KNVDH
+      is Between GWGS and HFDNG
+      no locations depend on me
+    DGKFK:
+      is at 12801,18914
+      these locations depend on me: JKG
+    DGQ:
+      is lost
+      these locations depend on me: CV
+    DGSDBC:
+      is at 13135,18448
+      these locations depend on me: FCHP
+    DGSJ:
+      is lost
+      is -139,84 Relative To TN
+      no locations depend on me
+    DGTHPH:
+      is lost
+      these locations depend on me: BFSNM DMT WW
+    DH:
+      is at 13457,18541
+      these locations depend on me: PNK
+    DHJQQ:
+      is at 13136,13840
+      these locations depend on me: DKPFW
+    DHK:
+      is at 14999,13649
+      no locations depend on me
+    DHVJ:
+      is lost
+      these locations depend on me: CGT MRTPPB
+    DJJ:
+      is lost
+      is Between BJ and SKM
+      is Between BS and JD
+      no locations depend on me
+    DKMB:
+      is lost
+      these locations depend on me: NMK
+    DKPFW:
+      is at 13156,13546
+      no locations depend on me
+    DM:
+      is at 13395,18494
+      these locations depend on me: DH
+    DMRV:
+      is lost
+      these locations depend on me: FCN RPH
+    DMT:
+      is lost
+      is -31,-57 Relative To DDCC
+      is -31,-57 Relative To DGTHPH
+      no locations depend on me
+    DP:
+      is lost
+      these locations depend on me: BBST
+    DPC:
+      is lost
+      is Between GHWPG and TWSMW
+      these locations depend on me: FR
+    DPKHNN:
+      is at 13121,18609
+      these locations depend on me: SHOVEL
+    DPTN:
+      is lost
+      these locations depend on me: CFTBTW MWNH
+    DQMBPN:
+      is at 12986,19464
+      these locations depend on me: GDPBG
+    DQTB:
+      is lost
+      is 59,-194 Relative To RHWGVQ
+      these locations depend on me: JNSCJ
+    DR:
+      is lost
+      these locations depend on me: DC WBSF
+    DS:
+      is lost
+      is Between DVC and KG
+      is 119,-123 Relative To PBJD
+      no locations depend on me
+    DTQHT:
+      is lost
+      these locations depend on me: BQN DCNRS
+    DV:
+      is lost
+      is Between PFSB and WFJ
+      is 11,135 Relative To PDPR
+      no locations depend on me
+    DVC:
+      is lost
+      is 82,-13 Relative To WKGVT
+      these locations depend on me: DS
+    DVMG:
+      is lost
+      these locations depend on me: JTF RJCMM
+    DVNHS:
+      is lost
+      these locations depend on me: CDWNT JQRJD
+    DVPC:
+      is lost
+      these locations depend on me: PDPSMB VRPRGS
+    DVSKSF:
+      is lost
+      is Between GDHCWJ and TDWJJJ
+      these locations depend on me: FJHNV
+    DW:
+      is lost
+      these locations depend on me: PKDQ VVCVNP
+    DWD:
+      is lost
+      is -170,-114 Relative To NM
+      these locations depend on me: TJ
+    DWPQ:
+      is lost
+      is -269,157 Relative To NV
+      these locations depend on me: KRPCR
+    DWRCHR:
+      is lost
+      is Between CJKS and WG
+      these locations depend on me: FPP
+    F:
+      is at 13979,17834
+      these locations depend on me: WN
+    FB:
+      is lost
+      these locations depend on me: MMGC RGPGVR
+    FBBK:
+      is lost
+      is Between GRWM and HWWM
+      is Between GRWM and MHSMPP
+      no locations depend on me
+    FBHJVW:
+      is lost
+      is 59,86 Relative To NPKDR
+      these locations depend on me: STRSQN
+    FBQKWV:
+      is lost
+      these locations depend on me: FMCK WBCPWT WGRQN
+    FC:
+      is lost
+      these locations depend on me: BVDQHK FNVWMT
+    FCGH:
+      is lost
+      these locations depend on me: NTRQKK TJ
+    FCHP:
+      is at 13056,18323
+      these locations depend on me: HTR
+    FCN:
+      is lost
+      is 85,42 Relative To DMRV
+      these locations depend on me: VSW
+    FCND:
+      is lost
+      these locations depend on me: NRRQK SHJ
+    FD:
+      is lost
+      these locations depend on me: GMWN SHM
+    FDHB:
+      is lost
+      these locations depend on me: GJ
+    FDTNC:
+      is lost
+      is -53,126 Relative To SM
+      is -53,126 Relative To CR
+      no locations depend on me
+    FG:
+      is lost
+      these locations depend on me: CMGDPF MKWT
+    FGBF:
+      is lost
+      is Between CBCQ and PFDDST
+      is 115,-59 Relative To SJKCDG
+      these locations depend on me: BNVTH
+    FGMJWG:
+      is lost
+      is Between GQF and KBMKP
+      is Between KBMKP and KSJPN
+      no locations depend on me
+    FGR:
+      is lost
+      these locations depend on me: PBR RRBD
+    FHD:
+      is lost
+      these locations depend on me: GNKQRJ
+    FHQ:
+      is at 12885,18118
+      these locations depend on me: WQBW
+    FHSS:
+      is lost
+      is -87,165 Relative To WFR
+      these locations depend on me: CV NMPHGB
+    FHTR:
+      is lost
+      is -82,231 Relative To FVNV
+      these locations depend on me: CBCQ
+    FJDM:
+      is lost
+      is -38,-119 Relative To RF
+      is Between TFBGR and TVJ
+      no locations depend on me
+    FJGWF:
+      is lost
+      is Between HFTC and TKK
+      these locations depend on me: BFRTGH
+    FJHNV:
+      is at 13587,15049
+      no locations depend on me
+    FJJTVR:
+      is lost
+      is Between GCFPG and WR
+      these locations depend on me: GJ
+    FKFD:
+      is lost
+      is -250,-241 Relative To TNHW
+      no locations depend on me
+    FKP:
+      is lost
+      these locations depend on me: CD FSGGR
+    FKTSB:
+      is lost
+      these locations depend on me: MT
+    FMCK:
+      is lost
+      is -284,43 Relative To FBQKWV
+      no locations depend on me
+    FMHD:
+      is lost
+      is 98,65 Relative To RVJSDV
+      these locations depend on me: GNGVQ
+    FMPMB:
+      is lost
+      these locations depend on me: KHRRG TQC
+    FMT:
+      is lost
+      is -118,47 Relative To CTP
+      these locations depend on me: QG
+    FMWJ:
+      is lost
+      is Between SFQC and TN
+      is Between TN and WRSS
+      no locations depend on me
+    FNB:
+      is at 13145,18475
+      these locations depend on me: CPG
+    FNHQ:
+      is lost
+      is 252,109 Relative To RMWQSJ
+      these locations depend on me: TJC
+    FNVWMT:
+      is lost
+      is 153,-150 Relative To FC
+      these locations depend on me: MF
+    FP:
+      is lost
+      is Between SJVHTP and VHV
+      is Between HGF and RGCPR
+      no locations depend on me
+    FPB:
+      is lost
+      these locations depend on me: BBST TV
+    FPP:
+      is lost
+      is Between DWRCHR and JDJWB
+      is Between JDJWB and WR
+      no locations depend on me
+    FPTTP:
+      is lost
+      is Between BQHK and QVJRJ
+      these locations depend on me: VT
+    FQ:
+      is at 13567,18485
+      these locations depend on me: PFRS
+    FQFM:
+      is at 14930,14063
+      these locations depend on me: BHMV
+    FQM:
+      is at 14645,12927
+      these locations depend on me: BBST
+    FQT:
+      is at 14800,13869
+      these locations depend on me: CDV
+    FR:
+      is at 13932,13941
+      no locations depend on me
+    FRFQRB:
+      is lost
+      these locations depend on me: VBQ
+    FSGGR:
+      is lost
+      is -118,-127 Relative To FKP
+      these locations depend on me: GVPR
+    FSGT:
+      is lost
+      these locations depend on me: GWS
+    FSJQGJ:
+      is at 13885,13433
+      no locations depend on me
+    FSMCN:
+      is lost
+      is Between BQHK and QVJRJ
+      these locations depend on me: NHQCG
+    FSPS:
+      is lost
+      these locations depend on me: MJFKCD
+    FT:
+      is at 12629,18632
+      these locations depend on me: PPB
+    FTCGJ:
+      is lost
+      these locations depend on me: BBDTK ST
+    FTHHN:
+      is lost
+      is -285,177 Relative To PKC
+      these locations depend on me: JBB
+    FTMC:
+      is lost
+      is -70,119 Relative To KJJWJ
+      these locations depend on me: VJSH
+    FTSFRG:
+      is at 14793,14005
+      these locations depend on me: JMCGT
+    FVNV:
+      is lost
+      these locations depend on me: FHTR JM SNKB
+    FVPF:
+      is lost
+      is Between BHG and MBGTH
+      is Between CQNFT and MNQKPN
+      no locations depend on me
+    FVWSHQ:
+      is lost
+      is Between BGR and CKW
+      is Between CKW and SPGGPN
+      no locations depend on me
+    FW:
+      is at 13555,18635
+      these locations depend on me: GCRHDP
+    FWHF:
+      is lost
+      is -100,71 Relative To WT
+      is -100,71 Relative To GCHT
+      no locations depend on me
+    FWT:
+      is lost
+      these locations depend on me: MF WDKTF
+    G:
+      is at 12620,19230
+      these locations depend on me: RBR
+    GB:
+      is lost
+      these locations depend on me: TCSHC VNVRQ
+    GC:
+      is lost
+      is Between KVVKMB and WWDHKS
+      these locations depend on me: RNNSQJ
+    GCFPG:
+      is lost
+      these locations depend on me: FJJTVR NVFCT
+    GCGBJB:
+      is at 12893,18388
+      these locations depend on me: VVGCJ
+    GCHT:
+      is lost
+      these locations depend on me: FWHF NR
+    GCQSQ:
+      is at 12931,19106
+      these locations depend on me: NT
+    GCRHDP:
+      is at 13505,18585
+      these locations depend on me: HPD
+    GD:
+      is lost
+      these locations depend on me: KNKCDG SKBT
+    GDHCWJ:
+      is lost
+      these locations depend on me: DVSKSF RNNSQJ
+    GDPBG:
+      is at 12861,19384
+      these locations depend on me: QQ
+    GDPJH:
+      is lost
+      these locations depend on me: NCM NNHQS
+    GF:
+      is lost
+      these locations depend on me: PF TJC
+    GFHCPB:
+      is lost
+      these locations depend on me: PKDQ QTDDH
+    GFHR:
+      is at 14162,13699
+      these locations depend on me: CDV
+    GFWTB:
+      is at 14089,13509
+      these locations depend on me: NVV
+    GG:
+      is lost
+      is 106,-265 Relative To WTNQP
+      these locations depend on me: WSCT
+    GGKR:
+      is lost
+      is -98,-65 Relative To CVHCV
+      these locations depend on me: CHHS
+    GGWKM:
+      is at 12973,18580
+      these locations depend on me: QJ
+    GHFJM:
+      is lost
+      these locations depend on me: NR WRSNB
+    GHH:
+      is lost
+      these locations depend on me: BJQ MPWJ
+    GHQSN:
+      is at 12503,19453
+      these locations depend on me: SW
+    GHV:
+      is lost
+      is -247,-172 Relative To CVFR
+      these locations depend on me: HBWNDH
+    GHWPG:
+      is lost
+      these locations depend on me: DPC VWGW
+    GJ:
+      is lost
+      is Between FJJTVR and VHJVW
+      is -311,-359 Relative To FDHB
+      these locations depend on me: TPWJJP
+    GK:
+      is at 15650,14162
+      no locations depend on me
+    GKHC:
+      is lost
+      is -287,63 Relative To WKMQFV
+      these locations depend on me: WKHTF
+    GKQBKK:
+      is lost
+      is -59,194 Relative To JJ
+      these locations depend on me: JBDPF
+    GKRDK:
+      is lost
+      is -320,61 Relative To VD
+      these locations depend on me: MBNFBC
+    GM:
+      is lost
+      is 81,35 Relative To JHTQWK
+      these locations depend on me: HF
+    GMCHJ:
+      is lost
+      is Between GWHGFM and HRKR
+      these locations depend on me: MKKRG
+    GMVN:
+      is at 14714,13707
+      these locations depend on me: BKVFCQ
+    GMWN:
+      is lost
+      is Between HFMSBR and NHMV
+      is Between FD and NHMV
+      no locations depend on me
+    GN:
+      is lost
+      is Between BT and PB
+      these locations depend on me: CRJ
+    GNDSBC:
+      is at 13087,18337
+      these locations depend on me: GR
+    GNGVQ:
+      is lost
+      is Between CVHCV and FMHD
+      these locations depend on me: MBNFBC
+    GNKQRJ:
+      is lost
+      is Between MTF and VGJHF
+      is 54,73 Relative To FHD
+      these locations depend on me: TGWJ
+    GNWN:
+      is lost
+      these locations depend on me: GWS SSVDD
+    GP:
+      is lost
+      is 235,-33 Relative To PQD
+      these locations depend on me: MHSMPP
+    GPHTRT:
+      is lost
+      is Between TNNK and WSR
+      is 35,33 Relative To RNW
+      is Between JSS and PF
+      no locations depend on me
+    GPTWGJ:
+      is lost
+      is Between BRJTB and QFGDC
+      is 215,88 Relative To QFF
+      no locations depend on me
+    GQF:
+      is at 14581,13928
+      these locations depend on me: FGMJWG
+    GQWQR:
+      is at 12937,18529
+      these locations depend on me: QTFJ
+    GR:
+      is at 12979,18368
+      these locations depend on me: BBJR
+    GRWM:
+      is lost
+      these locations depend on me: FBBK
+    GS:
+      is lost
+      is 165,-4 Relative To VK
+      these locations depend on me: MSQT
+    GSD:
+      is at 12808,18967
+      these locations depend on me: TB
+    GSS:
+      is lost
+      these locations depend on me: KBP RS
+    GT:
+      is lost
+      these locations depend on me: CHN QCBND
+    GTPSC:
+      is lost
+      these locations depend on me: JT VVR
+    GTSHJ:
+      is lost
+      these locations depend on me: HWQNQT JGQKTG
+    GVG:
+      is at 14691,13652
+      no locations depend on me
+    GVPR:
+      is lost
+      is Between FSGGR and TF
+      is Between CJ and CM
+      no locations depend on me
+    GW:
+      is at 13210,18131
+      these locations depend on me: VFJ
+    GWGS:
+      is lost
+      these locations depend on me: DGJ KVC
+    GWHD:
+      is lost
+      is 72,-75 Relative To QFKQ
+      is 39,307 Relative To CTVN
+      no locations depend on me
+    GWHGFM:
+      is at 14869,14316
+      these locations depend on me: GMCHJ
+    GWS:
+      is lost
+      is Between FSGT and VFGMFQ
+      is Between FSGT and GNWN
+      no locations depend on me
+    GWWGHV:
+      is lost
+      is -81,-35 Relative To VWJJK
+      these locations depend on me: VVPVV
+    H:
+      is at 12960,18630
+      these locations depend on me: JC
+    HB:
+      is lost
+      is Between SQKNG and WJMK
+      these locations depend on me: BRGWNR
+    HBBGPV:
+      is at 14401,13049
+      no locations depend on me
+    HBK:
+      is lost
+      is Between CJ and CM
+      these locations depend on me: M
+    HBT:
+      is at 12701,18553
+      these locations depend on me: WDCMW
+    HBWNDH:
+      is lost
+      is Between GHV and HJMKM
+      is Between HJMKM and NMPHGB
+      no locations depend on me
+    HC:
+      is at 12213,18458
+      these locations depend on me: CHGVKQ
+    HCBB:
+      is at 13802,13561
+      no locations depend on me
+    HCMH:
+      is lost
+      these locations depend on me: DDTTM JG PBHMT
+    HDBV:
+      is lost
+      is -132,22 Relative To JNSCJ
+      is -132,22 Relative To BDK
+      these locations depend on me: SNKPKT
+    HDMH:
+      is lost
+      these locations depend on me: HVKWB RDMVNW
+    HDPFKB:
+      is lost
+      is Between MSJCMK and PSHQR
+      these locations depend on me: HWPHV
+    HF:
+      is lost
+      is Between GM and VWJJK
+      these locations depend on me: CTJDG
+    HFDNG:
+      is lost
+      these locations depend on me: DGJ JT
+    HFMSBR:
+      is lost
+      is Between SKB and TWC
+      these locations depend on me: GMWN
+    HFQQCC:
+      is lost
+      these locations depend on me: NTTV
+    HFTC:
+      is lost
+      these locations depend on me: FJGWF
+    HGF:
+      is lost
+      these locations depend on me: FP NQMDVV
+    HGR:
+      is at 13328,18670
+      these locations depend on me: BJPW
+    HHDRQV:
+      is lost
+      is Between JW and NRSJPR
+      is -96,-220 Relative To HVWP
+      these locations depend on me: SDK
+    HJMKM:
+      is lost
+      these locations depend on me: HBWNDH
+    HKBMRH:
+      is at 13062,18838
+      these locations depend on me: R
+    HKGRMH:
+      is lost
+      these locations depend on me: BFSNM SHM
+    HKK:
+      is lost
+      these locations depend on me: MTF
+    HKNQ:
+      is lost
+      these locations depend on me: QVJ TDN
+    HM:
+      is lost
+      is Between CGT and VBQ
+      is Between JMN and VBQ
+      no locations depend on me
+    HMCSW:
+      is lost
+      these locations depend on me: DCTDHT SGRVN
+    HMVTC:
+      is at 12662,18225
+      these locations depend on me: KM
+    HN:
+      is lost
+      these locations depend on me: KH KW
+    HNCNBB:
+      is lost
+      these locations depend on me: BVQ DDTM QSDPD
+    HNJ:
+      is lost
+      these locations depend on me: JHH MTF PKGK
+    HPD:
+      is at 13412,18813
+      these locations depend on me: Q
+    HPGGS:
+      is at 14211,13959
+      no locations depend on me
+    HPN:
+      is lost
+      these locations depend on me: MHKH QT T
+    HPSQ:
+      is lost
+      these locations depend on me: BRGWNR
+    HQN:
+      is at 12976,19318
+      these locations depend on me: SRDJ
+    HQTCBG:
+      is lost
+      these locations depend on me: CGWB PGWF
+    HRJJHQ:
+      is at 12984,19036
+      these locations depend on me: JTN
+    HRKR:
+      is lost
+      is Between MJFKM and WWNSGS
+      is Between BT and PB
+      these locations depend on me: GMCHJ
+    HSBPQB:
+      is lost
+      is Between RDK and VWGW
+      these locations depend on me: VVPVV
+    HT:
+      is at 12767,18695
+      these locations depend on me: WSGQFP
+    HTR:
+      is at 12871,18399
+      these locations depend on me: GR
+    HTVVV:
+      is lost
+      is Between KWM and TDRNG
+      is -33,-173 Relative To MMSCT
+      no locations depend on me
+    HVKWB:
+      is lost
+      is -225,156 Relative To HDMH
+      these locations depend on me: KH TRCCP
+    HVSF:
+      is lost
+      these locations depend on me: JJS KRP
+    HVWP:
+      is lost
+      is -11,-214 Relative To MT
+      these locations depend on me: HHDRQV
+    HW:
+      is lost
+      these locations depend on me: DBP KCBPH WWDHKS
+    HWMQ:
+      is at 13569,13306
+      these locations depend on me: JJH
+    HWPHV:
+      is lost
+      is Between CKMK and JJS
+      is Between HDPFKB and RFS
+      no locations depend on me
+    HWQNQT:
+      is lost
+      is -10,-37 Relative To GTSHJ
+      these locations depend on me: PGWF
+    HWWM:
+      is lost
+      is 66,-110 Relative To JVR
+      these locations depend on me: FBBK
+    J:
+      is at 12212,18529
+      these locations depend on me: BFBCNS
+    JBB:
+      is at 14916,13673
+      no locations depend on me
+    JBDPF:
+      is at 13378,13710
+      no locations depend on me
+    JC:
+      is at 12824,18243
+      these locations depend on me: SHKRF
+    JCGBB:
+      is lost
+      is 116,281 Relative To CMHMHM
+      is 116,281 Relative To RJCMM
+      no locations depend on me
+    JCSKRB:
+      is lost
+      is Between CMMW and QCDMRN
+      is 39,6 Relative To TKK
+      no locations depend on me
+    JCWDT:
+      is lost
+      these locations depend on me: MWNH TV
+    JD:
+      is lost
+      these locations depend on me: DJJ QP
+    JDDDC:
+      is lost
+      is 261,-186 Relative To CQB
+      these locations depend on me: D
+    JDDGTC:
+      is at 15047,12942
+      these locations depend on me: RBWFS
+    JDJWB:
+      is lost
+      these locations depend on me: FPP
+    JDKW:
+      is lost
+      is Between KJNPV and TWJV
+      these locations depend on me: TWD
+    JFFB:
+      is lost
+      is Between PTQJWM and RNTDNC
+      these locations depend on me: CR
+    JG:
+      is lost
+      is Between HCMH and QSCMF
+      is Between WRSBC and WWRB
+      no locations depend on me
+    JGFDG:
+      is at 13135,18617
+      these locations depend on me: CPG
+    JGHBJR:
+      is lost
+      is Between PFNS and WHH
+      is Between PFNS and PSHB
+      no locations depend on me
+    JGJBQ:
+      is lost
+      is Between CWFW and SWCN
+      is Between NRTCQN and QSCMF
+      no locations depend on me
+    JGQKTG:
+      is lost
+      is Between CGWB and GTSHJ
+      these locations depend on me: KCSRJJ NCNWGB
+    JGW:
+      is lost
+      is -243,110 Relative To KKTJ
+      these locations depend on me: WSCT
+    JH:
+      is at 13096,18384
+      these locations depend on me: GNDSBC
+    JHH:
+      is lost
+      is Between HNJ and WQG
+      is Between WQG and X
+      no locations depend on me
+    JHM:
+      is at 15189,12874
+      these locations depend on me: TJ
+    JHRWP:
+      is lost
+      these locations depend on me: MT NHQCG
+    JHTQWK:
+      is lost
+      these locations depend on me: GM VVPVV
+    JJ:
+      is lost
+      these locations depend on me: GKQBKK JNSCJ
+    JJH:
+      is at 13618,13264
+      no locations depend on me
+    JJN:
+      is at 13553,13911
+      no locations depend on me
+    JJNV:
+      is lost
+      is Between BN and PQD
+      is 189,-136 Relative To KHQD
+      no locations depend on me
+    JJS:
+      is lost
+      is 193,174 Relative To HVSF
+      these locations depend on me: HWPHV
+    JK:
+      is at 14793,13830
+      no locations depend on me
+    JKG:
+      is at 12770,18949
+      these locations depend on me: VJHW
+    JM:
+      is lost
+      is Between FVNV and WSCN
+      is 5,-7 Relative To SNR
+      no locations depend on me
+    JMBJDB:
+      is at 13084,18366
+      these locations depend on me: WS
+    JMCGT:
+      is at 14703,14130
+      these locations depend on me: BNVTH
+    JMN:
+      is lost
+      these locations depend on me: HM RMJ
+    JNSCJ:
+      is lost
+      is Between DQTB and JJ
+      these locations depend on me: HDBV
+    JP:
+      is at 13091,18667
+      these locations depend on me: BMT
+    JPC:
+      is lost
+      these locations depend on me: KNKCDG SKBT
+    JPQMNG:
+      is at 12729,18750
+      these locations depend on me: FT
+    JQ:
+      is lost
+      these locations depend on me: PGWF RRBD
+    JQRJD:
+      is lost
+      is 77,-156 Relative To DVNHS
+      these locations depend on me: CR
+    JSDJ:
+      is lost
+      these locations depend on me: RVCCDQ SKFTM
+    JSM:
+      is at 13437,13554
+      no locations depend on me
+    JSRTPF:
+      is lost
+      these locations depend on me: MPFWW
+    JSS:
+      is lost
+      these locations depend on me: GPHTRT
+    JT:
+      is lost
+      is -291,-155 Relative To GTPSC
+      is -291,-155 Relative To HFDNG
+      no locations depend on me
+    JTD:
+      is at 13718,12438
+      these locations depend on me: BNJCCG
+    JTF:
+      is lost
+      is Between BHQW and DVMG
+      these locations depend on me: WTD
+    JTN:
+      is at 13093,18895
+      these locations depend on me: TFKFT
+    JV:
+      is at 12791,18576
+      these locations depend on me: JPQMNG
+    JVR:
+      is lost
+      these locations depend on me: HWWM VHJDF
+    JW:
+      is lost
+      these locations depend on me: HHDRQV RPRPP
+    JWSS:
+      is lost
+      is -121,-154 Relative To PJ
+      is Between WBS and WHKDBS
+      no locations depend on me
+    K:
+      is at 12200,18635
+      these locations depend on me: HC
+    KB:
+      is at 12231,18093
+      these locations depend on me: BWRJQR
+    KBMKP:
+      is lost
+      is Between QJPNSR and WJWW
+      these locations depend on me: FGMJWG
+    KBP:
+      is lost
+      is Between CCPQNB and GSS
+      these locations depend on me: QNGV
+    KBQSRN:
+      is lost
+      these locations depend on me: CRJ ST
+    KC:
+      is at 13814,12971
+      no locations depend on me
+    KCBC:
+      is at 15594,13872
+      these locations depend on me: KRPCR
+    KCBPH:
+      is lost
+      is 111,70 Relative To HW
+      no locations depend on me
+    KCSRJJ:
+      is lost
+      is Between JGQKTG and NMBB
+      these locations depend on me: TJQN
+    KF:
+      is at 12233,18633
+      these locations depend on me: SHDDC
+    KFKSPH:
+      is at 12692,18448
+      these locations depend on me: R
+    KG:
+      is lost
+      is Between BBDTK and DBHP
+      these locations depend on me: DS
+    KGH:
+      is lost
+      is -153,150 Relative To MS
+      these locations depend on me: BVDQHK
+    KGWMHP:
+      is lost
+      these locations depend on me: PHB QG
+    KH:
+      is lost
+      is Between RPQSGT and VRJD
+      is Between HN and HVKWB
+      no locations depend on me
+    KHQD:
+      is lost
+      these locations depend on me: JJNV MHRPS
+    KHRRG:
+      is lost
+      is Between FMPMB and QPHFW
+      these locations depend on me: WJWW
+    KJJWJ:
+      is lost
+      these locations depend on me: FTMC KJNKQ
+    KJNKQ:
+      is lost
+      is -70,119 Relative To KJJWJ
+      these locations depend on me: NP
+    KJNPV:
+      is lost
+      these locations depend on me: JDKW QNQ
+    KK:
+      is lost
+      is 93,115 Relative To VT
+      is 93,115 Relative To T
+      no locations depend on me
+    KKHCBG:
+      is lost
+      these locations depend on me: GVG MSJCMK
+    KKNM:
+      is lost
+      is Between BHG and MBGTH
+      is -363,47 Relative To RM
+      no locations depend on me
+    KKTJ:
+      is lost
+      is 117,172 Relative To MJ
+      these locations depend on me: JGW
+    KM:
+      is at 12837,18225
+      these locations depend on me: FHQ
+    KMB:
+      is lost
+      these locations depend on me: MKFC TGJTQH
+    KNBHNN:
+      is lost
+      these locations depend on me: CNJHP RMJ
+    KNKCDG:
+      is lost
+      is Between GD and JPC
+      these locations depend on me: TWD
+    KNSH:
+      is lost
+      these locations depend on me: BW KRPCR
+    KNVDH:
+      is lost
+      these locations depend on me: DGJ WBCN
+    KP:
+      is at 12944,18367
+      these locations depend on me: NGMHW
+    KPWMRM:
+      is lost
+      is Between QB and RWCS
+      is Between QB and QTDDH
+      no locations depend on me
+    KQT:
+      is lost
+      is 27,253 Relative To CWBS
+      is Between TNNK and WSR
+      these locations depend on me: CTQ
+    KRP:
+      is lost
+      is Between HVSF and NC
+      is 170,-46 Relative To MRNKBF
+      no locations depend on me
+    KRPCR:
+      is lost
+      is Between KCBC and MKKRG
+      is Between DWPQ and KNSH
+      no locations depend on me
+    KSBB:
+      is lost
+      these locations depend on me: BNJCCG QCBND
+    KSJPN:
+      is lost
+      these locations depend on me: FGMJWG NWFKMG
+    KSVGGJ:
+      is at 14113,13749
+      these locations depend on me: NP
+    KTF:
+      is at 13615,14453
+      no locations depend on me
+    KTKKSF:
+      is lost
+      is 262,137 Relative To NJWP
+      these locations depend on me: PNMN
+    KTKW:
+      is lost
+      is 92,-157 Relative To TCWVWF
+      these locations depend on me: CMHMHM QSMPQ
+    KTP:
+      is lost
+      is 152,-145 Relative To VGJHF
+      these locations depend on me: DHK
+    KVBR:
+      is lost
+      is Between TJRVD and WMQR
+      these locations depend on me: BRGWNR
+    KVC:
+      is lost
+      is Between GWGS and PSMSK
+      is Between PSMSK and SSVDD
+      no locations depend on me
+    KVGGC:
+      is lost
+      is Between TJQN and TWGS
+      these locations depend on me: MJ
+    KVVKMB:
+      is at 13966,15066
+      these locations depend on me: GC
+    KW:
+      is lost
+      is 225,-156 Relative To HN
+      these locations depend on me: RDMVNW
+    KWGR:
+      is lost
+      these locations depend on me: CTQ DFV WFWQFQ
+    KWM:
+      is lost
+      these locations depend on me: HTVVV RSVFD
+    KWQHW:
+      is lost
+      these locations depend on me: TDBGVD
+    M:
+      is lost
+      is -86,-291 Relative To QPNM
+      is -110,47 Relative To HBK
+      no locations depend on me
+    MBGTH:
+      is lost
+      these locations depend on me: FVPF KKNM
+    MBNFBC:
+      is lost
+      is Between GKRDK and RKCN
+      is Between GKRDK and GNGVQ
+      no locations depend on me
+    MC:
+      is at 12268,18159
+      these locations depend on me: S
+    MCFTP:
+      is lost
+      is -206,171 Relative To CMMW
+      no locations depend on me
+    MCHDG:
+      is at 13752,14926
+      these locations depend on me: FJHNV
+    MCSB:
+      is lost
+      these locations depend on me: VT
+    MCTF:
+      is at 12166,18786
+      these locations depend on me: KF
+    MDNDGC:
+      is lost
+      is 155,-59 Relative To VMQFJF
+      is 155,-59 Relative To PSHB
+      no locations depend on me
+    MF:
+      is lost
+      is Between FNVWMT and MS
+      is Between FWT and WDJ
+      no locations depend on me
+    MFB:
+      is lost
+      these locations depend on me: CDC D
+    MFFS:
+      is lost
+      these locations depend on me: MJT MKKRG
+    MG:
+      is at 12993,18852
+      these locations depend on me: DGC
+    MGPH:
+      is lost
+      is Between BVDQHK and RWCS
+      these locations depend on me: WBK
+    MHJWBQ:
+      is lost
+      is 119,-123 Relative To PBJD
+      is -86,-291 Relative To QPNM
+      no locations depend on me
+    MHKH:
+      is lost
+      is -141,3 Relative To HPN
+      no locations depend on me
+    MHRPS:
+      is lost
+      is Between KHQD and TTVB
+      is Between BDK and TTVB
+      no locations depend on me
+    MHSMPP:
+      is lost
+      is Between GP and NSJC
+      these locations depend on me: FBBK
+    MJ:
+      is lost
+      is Between KVGGC and QVJ
+      these locations depend on me: KKTJ
+    MJDG:
+      is at 15040,14024
+      these locations depend on me: FTSFRG
+    MJFKCD:
+      is lost
+      is Between FSPS and VBJ
+      is Between FSPS and TJRVD
+      no locations depend on me
+    MJFKM:
+      is lost
+      these locations depend on me: HRKR
+    MJT:
+      is lost
+      is -7,8 Relative To MFFS
+      is -7,8 Relative To RFPJTC
+      no locations depend on me
+    MKFC:
+      is lost
+      is 145,184 Relative To KMB
+      these locations depend on me: MTWKT
+    MKKRG:
+      is lost
+      is Between GMCHJ and MFFS
+      these locations depend on me: KRPCR
+    MKT:
+      is lost
+      is -313,-70 Relative To RSQ
+      these locations depend on me: T
+    MKVB:
+      is lost
+      is 106,-265 Relative To WTNQP
+      these locations depend on me: WJWW
+    MKWT:
+      is at 14930,13642
+      no locations depend on me
+    MMGC:
+      is lost
+      is Between RD and SWGFD
+      is 134,74 Relative To FB
+      these locations depend on me: MPFWW
+    MMSCT:
+      is lost
+      these locations depend on me: BFSNM HTVVV
+    MNQKPN:
+      is lost
+      these locations depend on me: FVPF NNHQS
+    MPFWW:
+      is lost
+      is Between JSRTPF and MMGC
+      is Between JSRTPF and NBH
+      no locations depend on me
+    MPWJ:
+      is lost
+      is 166,-258 Relative To GHH
+      these locations depend on me: CDV
+    MQBPNW:
+      is at 13186,17639
+      these locations depend on me: TG
+    MQJ:
+      is at 14527,14055
+      these locations depend on me: RFCTS
+    MQTHC:
+      is at 13202,18754
+      these locations depend on me: JTN
+    MRJ:
+      is at 13832,18073
+      these locations depend on me: SKN
+    MRNKBF:
+      is lost
+      these locations depend on me: KRP WRSBC
+    MRTPPB:
+      is lost
+      is 176,-330 Relative To DHVJ
+      these locations depend on me: CRJ
+    MS:
+      is lost
+      these locations depend on me: KGH MF
+    MSJCMK:
+      is lost
+      is 185,4 Relative To KKHCBG
+      these locations depend on me: CSKFSP HDPFKB
+    MSQT:
+      is lost
+      is Between GS and VTFNW
+      these locations depend on me: VMG
+    MT:
+      is lost
+      is Between FKTSB and RGK
+      is Between BKV and JHRWP
+      these locations depend on me: HVWP
+    MTF:
+      is lost
+      is Between HKK and HNJ
+      is -152,145 Relative To WVQVFB
+      these locations depend on me: GNKQRJ
+    MTWKT:
+      is lost
+      is Between MKFC and NTWC
+      these locations depend on me: PHWJQT
+    MWNH:
+      is lost
+      is Between DPTN and JCWDT
+      is -34,112 Relative To BCSMG
+      no locations depend on me
+    N:
+      is at 13188,18516
+      these locations depend on me: NVDCC
+    NB:
+      is at 13012,18225
+      these locations depend on me: KM
+    NBH:
+      is lost
+      these locations depend on me: MPFWW WQKB
+    NC:
+      is lost
+      is -193,-174 Relative To CKMK
+      these locations depend on me: KRP
+    NCDJSR:
+      is lost
+      these locations depend on me: D PKGK
+    NCM:
+      is lost
+      is 168,-32 Relative To GDPJH
+      these locations depend on me: NMBB
+    NCNWGB:
+      is lost
+      is Between DCWFHB and JGQKTG
+      these locations depend on me: RGBP V
+    NDV:
+      is at 12529,18514
+      these locations depend on me: FT
+    NF:
+      is lost
+      these locations depend on me: BBDTK ST
+    NFNM:
+      is lost
+      is -79,26 Relative To VHJDF
+      is -79,26 Relative To WRSNB
+      no locations depend on me
+    NG:
+      is lost
+      these locations depend on me: CT
+    NGGW:
+      is lost
+      these locations depend on me: HBBGPV NQMDVV
+    NGMHW:
+      is at 12881,18306
+      these locations depend on me: SFCMN
+    NH:
+      is at 11875,18791
+      these locations depend on me: SVKT
+    NHMV:
+      is lost
+      these locations depend on me: GMWN
+    NHQCG:
+      is lost
+      is Between BKV and JHRWP
+      is Between FSMCN and QCQ
+      these locations depend on me: RBWFS
+    NJ:
+      is lost
+      is Between RGK and WSHB
+      these locations depend on me: NMK
+    NJFDKN:
+      is at 14594,14111
+      these locations depend on me: BHMV
+    NJKN:
+      is lost
+      these locations depend on me: PT
+    NJWP:
+      is lost
+      these locations depend on me: CCRP KTKKSF
+    NKVFTM:
+      is at 12468,18923
+      these locations depend on me: THSTBK
+    NM:
+      is lost
+      these locations depend on me: DWD WWRB
+    NMBB:
+      is lost
+      is Between NCM and NVH
+      these locations depend on me: KCSRJJ
+    NMK:
+      is lost
+      is Between DKMB and NJ
+      is Between DKMB and RNJGJS
+      no locations depend on me
+    NMPHGB:
+      is lost
+      is Between FHSS and WSMWK
+      these locations depend on me: HBWNDH
+    NNHQS:
+      is lost
+      is 168,-32 Relative To GDPJH
+      is Between CQNFT and MNQKPN
+      no locations depend on me
+    NNJNDN:
+      is at 14088,14385
+      these locations depend on me: QR
+    NP:
+      is lost
+      is Between KJNKQ and KSVGGJ
+      these locations depend on me: BD
+    NPCBCF:
+      is lost
+      these locations depend on me: PFNS
+    NPKDR:
+      is lost
+      these locations depend on me: FBHJVW QDKDV
+    NPKSP:
+      is lost
+      these locations depend on me: SKM TP VMQFJF
+    NQMDVV:
+      is lost
+      is 78,86 Relative To NGGW
+      is Between HGF and RGCPR
+      no locations depend on me
+    NR:
+      is lost
+      is Between GHFJM and QWWNMT
+      is Between BPH and GCHT
+      these locations depend on me: FQFM
+    NRGF:
+      is at 15096,13857
+      these locations depend on me: BKVFCQ
+    NRRQK:
+      is lost
+      is 116,-76 Relative To FCND
+      these locations depend on me: JK
+    NRSJPR:
+      is lost
+      these locations depend on me: HHDRQV RPRPP
+    NRTCQN:
+      is lost
+      is 252,109 Relative To RMWQSJ
+      these locations depend on me: JGJBQ
+    NS:
+      is lost
+      is 39,307 Relative To CTVN
+      these locations depend on me: DBP
+    NSJC:
+      is lost
+      these locations depend on me: BN MHSMPP
+    NSQ:
+      is lost
+      these locations depend on me: DBB GK
+    NSW:
+      is lost
+      is Between RGRH and RPRNTR
+      is Between CHRC and RPRNTR
+      no locations depend on me
+    NT:
+      is at 12838,19005
+      these locations depend on me: VJHW
+    NTFFKP:
+      is lost
+      these locations depend on me: P RVKCJP
+    NTJJFK:
+      is lost
+      these locations depend on me: VQMKWN VSW
+    NTRQKK:
+      is lost
+      is 404,-108 Relative To FCGH
+      these locations depend on me: JDDGTC
+    NTT:
+      is at 14085,13817
+      these locations depend on me: VJSH
+    NTTV:
+      is lost
+      is Between DDCC and HFQQCC
+      is Between HFQQCC and TRBQCT
+      no locations depend on me
+    NTWC:
+      is lost
+      these locations depend on me: MTWKT WC
+    NV:
+      is lost
+      these locations depend on me: DWPQ RD
+    NVDCC:
+      is at 12799,18477
+      these locations depend on me: WDCMW
+    NVFCT:
+      is lost
+      is -198,42 Relative To GCFPG
+      is -198,42 Relative To QJFGDW
+      no locations depend on me
+    NVH:
+      is lost
+      these locations depend on me: NMBB WFDJ
+    NVV:
+      is lost
+      is Between GFWTB and VBPJ
+      these locations depend on me: TRBQCT
+    NWFKMG:
+      is lost
+      is -194,-78 Relative To VTCSK
+      is Between KSJPN and TGJTQH
+      no locations depend on me
+    P:
+      is lost
+      is Between NTFFKP and WWKJP
+      is Between CHN and SHT
+      no locations depend on me
+    PB:
+      is lost
+      these locations depend on me: GN HRKR
+    PBHMT:
+      is lost
+      is 13,196 Relative To HCMH
+      no locations depend on me
+    PBJD:
+      is lost
+      these locations depend on me: DS MHJWBQ
+    PBR:
+      is lost
+      is 122,-111 Relative To FGR
+      these locations depend on me: JJH
+    PBSVJ:
+      is at 14827,13829
+      these locations depend on me: JBB
+    PC:
+      is at 13880,18890
+      these locations depend on me: WQMQ
+    PCPCCF:
+      is lost
+      these locations depend on me: RGRH TSCPP
+    PDPR:
+      is lost
+      these locations depend on me: DV PFB
+    PDPSMB:
+      is lost
+      is Between BJQ and VKFTKM
+      is Between DVPC and VKFTKM
+      no locations depend on me
+    PDQRNG:
+      is lost
+      these locations depend on me: RVCCDQ VKJVBQ
+    PF:
+      is lost
+      is -279,-275 Relative To GF
+      is -279,-275 Relative To CD
+      these locations depend on me: GPHTRT
+    PFB:
+      is at 13190,13264
+      no locations depend on me
+    PFDDST:
+      is lost
+      is Between SGRVN and SSWHT
+      these locations depend on me: DFV FGBF
+    PFNS:
+      is lost
+      is 59,-50 Relative To NPCBCF
+      these locations depend on me: JGHBJR
+    PFRS:
+      is at 13226,18295
+      these locations depend on me: SHKRF
+    PFSB:
+      is lost
+      is 10,-296 Relative To VRJD
+      these locations depend on me: DV
+    PGWF:
+      is lost
+      is Between HQTCBG and HWQNQT
+      is Between JQ and RDMVNW
+      these locations depend on me: BHQW
+    PHB:
+      is lost
+      is 118,-47 Relative To KGWMHP
+      these locations depend on me: SKB
+    PHS:
+      is at 15114,13588
+      no locations depend on me
+    PHWJQT:
+      is lost
+      is Between MTWKT and QCQ
+      is -190,-8 Relative To RWTH
+      no locations depend on me
+    PJ:
+      is lost
+      these locations depend on me: JWSS VFGMFQ
+    PJMJR:
+      is at 13939,13009
+      no locations depend on me
+    PJRR:
+      is lost
+      these locations depend on me: WVG
+    PKC:
+      is lost
+      these locations depend on me: FTHHN TGWJ
+    PKDQ:
+      is lost
+      is 105,-289 Relative To GFHCPB
+      is -71,12 Relative To DW
+      no locations depend on me
+    PKGK:
+      is lost
+      is 56,-23 Relative To NCDJSR
+      is 205,-343 Relative To HNJ
+      no locations depend on me
+    PKJDJ:
+      is at 14227,13207
+      no locations depend on me
+    PKTSGB:
+      is lost
+      these locations depend on me: QNGV
+    PMTPM:
+      is at 14790,13576
+      no locations depend on me
+    PN:
+      is lost
+      these locations depend on me: RVSJ
+    PNK:
+      is at 13393,18253
+      these locations depend on me: DGSDBC
+    PNMN:
+      is lost
+      is Between DCNRS and KTKKSF
+      these locations depend on me: BFSNM
+    PNPDDK:
+      is lost
+      these locations depend on me: TCSHC VNVRQ
+    PNVSR:
+      is at 13736,18011
+      these locations depend on me: SKN
+    PPB:
+      is at 12595,18598
+      these locations depend on me: BJMP
+    PPPSD:
+      is at 13667,13222
+      these locations depend on me: JJH
+    PQD:
+      is lost
+      these locations depend on me: GP JJNV
+    PQTW:
+      is lost
+      these locations depend on me: SKM VMQFJF
+    PRQRTP:
+      is lost
+      these locations depend on me: TV
+    PRW:
+      is lost
+      these locations depend on me: RS
+    PS:
+      is lost
+      is Between SC and SJVHTP
+      these locations depend on me: BGR WB
+    PSHB:
+      is lost
+      these locations depend on me: JGHBJR MDNDGC
+    PSHQR:
+      is lost
+      these locations depend on me: BC HDPFKB
+    PSMSK:
+      is lost
+      these locations depend on me: KVC
+    PSQH:
+      is at 13285,12640
+      these locations depend on me: BNJCCG
+    PT:
+      is lost
+      is Between NJKN and SHWTC
+      is Between NJKN and VBJ
+      these locations depend on me: BM
+    PTK:
+      is lost
+      these locations depend on me: VVND
+    PTQJWM:
+      is lost
+      these locations depend on me: JFFB WBS
+    PTRTC:
+      is lost
+      is -194,-78 Relative To VTCSK
+      these locations depend on me: CQWQ
+    PV:
+      is lost
+      is -198,-176 Relative To RNPMK
+      these locations depend on me: HCBB
+    PVCW:
+      is lost
+      is 34,40 Relative To RVCS
+      these locations depend on me: DKPFW
+    Q:
+      is at 13107,18490
+      these locations depend on me: JGFDG
+    QB:
+      is lost
+      these locations depend on me: KPWMRM
+    QBFJGP:
+      is lost
+      is -103,258 Relative To RKKV
+      these locations depend on me: SSWHT
+    QCBND:
+      is lost
+      is Between KSBB and RGPGVR
+      is Between GT and TSWT
+      no locations depend on me
+    QCDMRN:
+      is lost
+      these locations depend on me: JCSKRB JJN
+    QCQ:
+      is lost
+      these locations depend on me: NHQCG PHWJQT
+    QDKDV:
+      is lost
+      is Between DBVQNV and RHHJ
+      is Between NPKDR and VMQNPV
+      no locations depend on me
+    QDWKJM:
+      is lost
+      these locations depend on me: JSM WG
+    QF:
+      is at 12948,18844
+      these locations depend on me: RVGF
+    QFF:
+      is lost
+      these locations depend on me: GPTWGJ KTF
+    QFGDC:
+      is lost
+      these locations depend on me: DCTJF GPTWGJ
+    QFKQ:
+      is lost
+      these locations depend on me: DC GWHD
+    QG:
+      is lost
+      is Between FMT and KGWMHP
+      these locations depend on me: KC
+    QHJH:
+      is lost
+      these locations depend on me: STRSQN VMQNPV
+    QJ:
+      is at 12863,18416
+      these locations depend on me: CS
+    QJFGDW:
+      is lost
+      is Between CMFTP and WQMPWD
+      these locations depend on me: NVFCT
+    QJPNSR:
+      is lost
+      these locations depend on me: KBMKP
+    QKBQ:
+      is lost
+      these locations depend on me: WBK
+    QNGV:
+      is lost
+      is Between DG and PKTSGB
+      is Between KBP and PKTSGB
+      no locations depend on me
+    QNQ:
+      is at 15364,14005
+      no locations depend on me
+    QP:
+      is at 13615,13675
+      no locations depend on me
+    QPHFW:
+      is lost
+      these locations depend on me: KHRRG TQC
+    QPNM:
+      is lost
+      these locations depend on me: M MHJWBQ
+    QQ:
+      is at 12901,19222
+      these locations depend on me: GCQSQ
+    QR:
+      is at 14180,14019
+      no locations depend on me
+    QRN:
+      is at 13543,12790
+      these locations depend on me: BFRTGH
+    QSCMF:
+      is lost
+      these locations depend on me: JG JGJBQ
+    QSDPD:
+      is lost
+      is Between HNCNBB and WRSNB
+      no locations depend on me
+    QSMPQ:
+      is lost
+      is 11,185 Relative To VRPRGS
+      is 11,185 Relative To KTKW
+      no locations depend on me
+    QSSQ:
+      is at 14617,12970
+      these locations depend on me: FQM
+    QT:
+      is lost
+      is -243,54 Relative To WBSF
+      is -243,54 Relative To HPN
+      no locations depend on me
+    QTDDH:
+      is lost
+      is 105,-289 Relative To GFHCPB
+      these locations depend on me: KPWMRM
+    QTFJ:
+      is at 13003,18695
+      these locations depend on me: DPKHNN
+    QVJ:
+      is lost
+      is -185,117 Relative To HKNQ
+      these locations depend on me: MJ
+    QVJRJ:
+      is lost
+      these locations depend on me: FPTTP FSMCN
+    QVP:
+      is at 14772,14073
+      no locations depend on me
+    QW:
+      is at 13237,18494
+      these locations depend on me: RCTJHQ
+    QWGB:
+      is at 12688,17856
+      these locations depend on me: JC
+    QWWNMT:
+      is lost
+      these locations depend on me: NR WRSNB
+    R:
+      is at 12877,18643
+      these locations depend on me: DGSDBC
+    RBR:
+      is at 12481,18872
+      these locations depend on me: GSD
+    RBWFS:
+      is lost
+      is Between JDDGTC and NHQCG
+      no locations depend on me
+    RCTJHQ:
+      is at 13433,18415
+      these locations depend on me: BPKD
+    RD:
+      is at 15630,13824
+      these locations depend on me: MMGC
+    RDBQG:
+      is lost
+      these locations depend on me: HPGGS VVPVV
+    RDK:
+      is lost
+      these locations depend on me: HSBPQB TWSMW
+    RDMVNW:
+      is lost
+      is Between HDMH and KW
+      these locations depend on me: PGWF
+    RDQHHQ:
+      is at 12802,18755
+      these locations depend on me: MG
+    RF:
+      is lost
+      these locations depend on me: DCTJF FJDM
+    RFCTS:
+      is at 14613,14255
+      these locations depend on me: JMCGT
+    RFKQT:
+      is lost
+      is -165,4 Relative To VTFNW
+      these locations depend on me: BKS
+    RFPJTC:
+      is lost
+      is -201,-66 Relative To DBB
+      these locations depend on me: MJT
+    RFS:
+      is lost
+      these locations depend on me: BHPJK HWPHV
+    RGBP:
+      is lost
+      is Between NCNWGB and TWVJ
+      these locations depend on me: CDC
+    RGCPR:
+      is lost
+      these locations depend on me: FP NQMDVV
+    RGK:
+      is lost
+      these locations depend on me: MT NJ STNBN
+    RGPGVR:
+      is lost
+      is 134,74 Relative To FB
+      these locations depend on me: QCBND
+    RGRH:
+      is lost
+      is Between BKVFCQ and PCPCCF
+      these locations depend on me: NSW
+    RHGFHC:
+      is at 13343,18490
+      these locations depend on me: JH
+    RHHJ:
+      is lost
+      is -119,-306 Relative To RTMWSW
+      these locations depend on me: QDKDV
+    RHWGVQ:
+      is lost
+      these locations depend on me: DQTB JBDPF
+    RJCMM:
+      is lost
+      is Between BHQW and DVMG
+      these locations depend on me: JCGBB
+    RK:
+      is at 13399,18326
+      these locations depend on me: HGR
+    RKCN:
+      is at 14076,14215
+      these locations depend on me: MBNFBC
+    RKKV:
+      is lost
+      these locations depend on me: BHMV QBFJGP
+    RM:
+      is lost
+      is -179,336 Relative To CMCGWB
+      these locations depend on me: KKNM VVND
+    RMJ:
+      is lost
+      is Between DBNGGS and KNBHNN
+      is Between DCFB and JMN
+      no locations depend on me
+    RMWQSJ:
+      is lost
+      these locations depend on me: FNHQ NRTCQN
+    RNJGJS:
+      is at 14925,14154
+      these locations depend on me: NMK
+    RNNSQJ:
+      is lost
+      is Between GC and VKWC
+      is Between GDHCWJ and TDWJJJ
+      no locations depend on me
+    RNPMK:
+      is lost
+      is Between BD and RPH
+      these locations depend on me: PV
+    RNQ:
+      is at 12793,18519
+      these locations depend on me: QF
+    RNTBCM:
+      is at 14384,13563
+      no locations depend on me
+    RNTDNC:
+      is lost
+      is -161,205 Relative To WHKDBS
+      these locations depend on me: JFFB
+    RNW:
+      is lost
+      these locations depend on me: GPHTRT WKMQFV
+    RPC:
+      is at 13186,17581
+      these locations depend on me: MQBPNW
+    RPH:
+      is lost
+      is Between DMRV and VQMKWN
+      these locations depend on me: RNPMK
+    RPQSGT:
+      is lost
+      is -10,296 Relative To WFJ
+      these locations depend on me: KH
+    RPRNTR:
+      is lost
+      these locations depend on me: NSW
+    RPRPP:
+      is lost
+      is Between JW and NRSJPR
+      these locations depend on me: WMDB
+    RR:
+      is at 13448,13819
+      these locations depend on me: VMG
+    RRBD:
+      is lost
+      is -117,-1 Relative To JQ
+      is Between FGR and WSNR
+      no locations depend on me
+    RRJ:
+      is at 14767,13830
+      no locations depend on me
+    RS:
+      is at 14669,13852
+      no locations depend on me
+    RSDPHR:
+      is lost
+      these locations depend on me: CV PKJDJ
+    RSQ:
+      is lost
+      these locations depend on me: CTJDG MKT
+    RSVFD:
+      is lost
+      is -156,29 Relative To KWM
+      these locations depend on me: CQR
+    RTFPPD:
+      is at 12489,18577
+      these locations depend on me: BMT
+    RTHJSW:
+      is lost
+      is 119,306 Relative To DBVQNV
+      these locations depend on me: CQR
+    RTMWSW:
+      is lost
+      these locations depend on me: CQR RHHJ
+    RVCCDQ:
+      is lost
+      is Between JSDJ and TSPW
+      is Between CQQJQ and PDQRNG
+      no locations depend on me
+    RVCS:
+      is lost
+      these locations depend on me: PVCW WJWW
+    RVGF:
+      is at 13229,18781
+      these locations depend on me: CRDSK
+    RVJSDV:
+      is lost
+      these locations depend on me: CHHS FMHD
+    RVKCJP:
+      is lost
+      is Between NTFFKP and WWKJP
+      these locations depend on me: VKCKHJ
+    RVSJ:
+      is lost
+      is Between CV and PN
+      is Between PN and SHT
+      no locations depend on me
+    RWCS:
+      is lost
+      these locations depend on me: KPWMRM MGPH
+    RWTH:
+      is lost
+      these locations depend on me: PHWJQT SKBT
+    S:
+      is at 12410,18438
+      these locations depend on me: NVDCC
+    SC:
+      is lost
+      these locations depend on me: PS
+    SDK:
+      is lost
+      is 400,-66 Relative To HHDRQV
+      no locations depend on me
+    SFCMN:
+      is at 12874,18474
+      these locations depend on me: SVGPV
+    SFQC:
+      is at 13629,13713
+      these locations depend on me: FMWJ
+    SFSGW:
+      is at 14355,12631
+      these locations depend on me: CFTBTW
+    SGQ:
+      is lost
+      these locations depend on me: JJH WSNR
+    SGRVN:
+      is lost
+      is Between CJHVJJ and HMCSW
+      these locations depend on me: PFDDST
+    SHDDC:
+      is at 12187,18442
+      these locations depend on me: K
+    SHJ:
+      is lost
+      is 116,-76 Relative To FCND
+      these locations depend on me: CMQSB
+    SHKRF:
+      is at 13025,18269
+      these locations depend on me: RHGFHC
+    SHM:
+      is lost
+      is Between FD and HKGRMH
+      these locations depend on me: SPVDTS
+    SHOVEL:
+      is at 13048,18671
+      no locations depend on me
+    SHT:
+      is lost
+      these locations depend on me: P RVSJ
+    SHVBSB:
+      is at 14871,13914
+      these locations depend on me: RRJ
+    SHWTC:
+      is lost
+      is 220,5 Relative To VJ
+      these locations depend on me: PT
+    SJKCDG:
+      is lost
+      these locations depend on me: FGBF
+    SJVHTP:
+      is lost
+      is -108,111 Relative To VWNDK
+      these locations depend on me: FP PS
+    SKB:
+      is lost
+      is Between CTP and PHB
+      these locations depend on me: HFMSBR
+    SKBT:
+      is lost
+      is -190,-8 Relative To RWTH
+      is Between GD and JPC
+      no locations depend on me
+    SKFTM:
+      is lost
+      is 163,230 Relative To WVG
+      is -241,243 Relative To WMWJJ
+      is 163,230 Relative To JSDJ
+      no locations depend on me
+    SKM:
+      is lost
+      is Between NPKSP and PQTW
+      these locations depend on me: DJJ
+    SKN:
+      is at 13784,18042
+      these locations depend on me: F
+    SKQPS:
+      is lost
+      is 65,-174 Relative To VGJHF
+      no locations depend on me
+    SM:
+      is lost
+      these locations depend on me: CT FDTNC
+    SNKB:
+      is lost
+      is -346,-87 Relative To FVNV
+      no locations depend on me
+    SNKPKT:
+      is lost
+      is Between CQR and HDBV
+      no locations depend on me
+    SNNVC:
+      is lost
+      is 93,60 Relative To VBPJ
+      is 78,52 Relative To TNHW
+      no locations depend on me
+    SNQKN:
+      is at 12893,18543
+      these locations depend on me: GQWQR
+    SNR:
+      is lost
+      these locations depend on me: JM TGWJ
+    SNV:
+      is at 13629,18336
+      these locations depend on me: RCTJHQ
+    SPGGPN:
+      is lost
+      is Between CNJHP and WGT
+      these locations depend on me: FVWSHQ
+    SPVDTS:
+      is lost
+      is -233,-160 Relative To SHM
+      is -233,-160 Relative To VHJVW
+      no locations depend on me
+    SQKNG:
+      is lost
+      these locations depend on me: HB QVP
+    SRDJ:
+      is at 13217,19182
+      these locations depend on me: DQMBPN
+    SSFK:
+      is at 14297,13410
+      these locations depend on me: CMHMHM
+    SSGM:
+      is at 13690,13730
+      no locations depend on me
+    SSVDD:
+      is lost
+      is Between GNWN and VSW
+      these locations depend on me: KVC
+    SSWHT:
+      is lost
+      is -246,139 Relative To QBFJGP
+      these locations depend on me: PFDDST
+    ST:
+      is lost
+      is Between FTCGJ and NF
+      is Between DDKQQ and KBQSRN
+      no locations depend on me
+    STNBN:
+      is lost
+      is 130,7 Relative To RGK
+      these locations depend on me: CJHVJJ
+    STRSQN:
+      is at 14172,12757
+      no locations depend on me
+    SV:
+      is lost
+      these locations depend on me: SSGM WHH
+    SVGPV:
+      is at 12975,18733
+      these locations depend on me: SHOVEL
+    SVKT:
+      is at 12160,18673
+      these locations depend on me: CCVGQ
+    SW:
+      is at 12440,19482
+      these locations depend on me: G
+    SWCN:
+      is lost
+      these locations depend on me: JGJBQ PMTPM
+    SWGFD:
+      is lost
+      these locations depend on me: MMGC
+    T:
+      is lost
+      is Between HPN and MKT
+      these locations depend on me: KK
+    TB:
+      is at 13069,18861
+      these locations depend on me: QTFJ
+    TBB:
+      is lost
+      these locations depend on me: BPH VHV
+    TBHDM:
+      is lost
+      these locations depend on me: BHQW
+    TCSHC:
+      is lost
+      is Between GB and PNPDDK
+      is -118,277 Relative To WBCPWT
+      no locations depend on me
+    TCWVWF:
+      is lost
+      these locations depend on me: KTKW
+    TDBGVD:
+      is lost
+      is Between KWQHW and TWGS
+      is Between CDWNT and KWQHW
+      no locations depend on me
+    TDN:
+      is lost
+      is -7,179 Relative To TPWJJP
+      is -7,179 Relative To HKNQ
+      no locations depend on me
+    TDRNG:
+      is lost
+      is 156,-29 Relative To WV
+      these locations depend on me: HTVVV
+    TDWJJJ:
+      is lost
+      these locations depend on me: DVSKSF RNNSQJ
+    TF:
+      is lost
+      is Between DCTDHT and VKCKHJ
+      these locations depend on me: GVPR
+    TFBGR:
+      is lost
+      these locations depend on me: DBP FJDM
+    TFKFT:
+      is at 13013,18545
+      these locations depend on me: FNB
+    TG:
+      is at 13053,17959
+      these locations depend on me: TVB
+    TGJTQH:
+      is lost
+      is Between KMB and WC
+      these locations depend on me: NWFKMG
+    TGWJ:
+      is lost
+      is Between GNKQRJ and SNR
+      is -285,177 Relative To PKC
+      no locations depend on me
+    THSTBK:
+      is at 12800,18978
+      these locations depend on me: G
+    TJ:
+      is lost
+      is 404,-108 Relative To FCGH
+      is Between DWD and JHM
+      no locations depend on me
+    TJC:
+      is lost
+      is Between FNHQ and GF
+      these locations depend on me: WTD
+    TJQN:
+      is lost
+      is -133,268 Relative To KCSRJJ
+      these locations depend on me: KVGGC
+    TJRVD:
+      is lost
+      these locations depend on me: KVBR MJFKCD
+    TKK:
+      is lost
+      these locations depend on me: FJGWF JCSKRB WBCN
+    TN:
+      is lost
+      these locations depend on me: DGSJ FMWJ
+    TNHW:
+      is lost
+      these locations depend on me: FKFD SNNVC VPBNC
+    TNNK:
+      is lost
+      these locations depend on me: GPHTRT KQT
+    TP:
+      is lost
+      is Between CTP and NPKSP
+      no locations depend on me
+    TPCC:
+      is at 13735,19025
+      these locations depend on me: PC
+    TPWJJP:
+      is lost
+      is -62,93 Relative To GJ
+      these locations depend on me: TDN
+    TQC:
+      is at 12903,13798
+      no locations depend on me
+    TQMF:
+      is at 14228,13674
+      these locations depend on me: RNTBCM WF
+    TRBQCT:
+      is lost
+      is -22,-133 Relative To NVV
+      these locations depend on me: NTTV
+    TRCCP:
+      is lost
+      is Between DBP and HVKWB
+      no locations depend on me
+    TSCPP:
+      is at 15431,13864
+      no locations depend on me
+    TSPW:
+      is lost
+      these locations depend on me: DDTM RVCCDQ
+    TSWT:
+      is lost
+      these locations depend on me: CHN QCBND
+    TTPFPV:
+      is at 12753,18252
+      these locations depend on me: QJ
+    TTVB:
+      is lost
+      these locations depend on me: MHRPS
+    TV:
+      is lost
+      is Between FPB and PRQRTP
+      is Between JCWDT and PRQRTP
+      no locations depend on me
+    TVB:
+      is at 13365,17970
+      these locations depend on me: WQBW
+    TVJ:
+      is lost
+      these locations depend on me: DBP FJDM
+    TWC:
+      is lost
+      these locations depend on me: HFMSBR PJMJR
+    TWCHCD:
+      is at 12929,19128
+      these locations depend on me: DGC
+    TWD:
+      is at 15082,13970
+      no locations depend on me
+    TWGS:
+      is lost
+      these locations depend on me: KVGGC TDBGVD
+    TWJV:
+      is lost
+      these locations depend on me: JDKW QNQ
+    TWSMT:
+      is at 12124,18521
+      these locations depend on me: CCVGQ
+    TWSMW:
+      is lost
+      is 11,-60 Relative To RDK
+      these locations depend on me: DPC
+    TWVJ:
+      is lost
+      these locations depend on me: RGBP V
+    V:
+      is lost
+      is Between NCNWGB and TWVJ
+      is 82,-13 Relative To WKGVT
+      no locations depend on me
+    VBJ:
+      is lost
+      these locations depend on me: MJFKCD PT
+    VBPJ:
+      is lost
+      these locations depend on me: NVV SNNVC
+    VBQ:
+      is lost
+      is 18,144 Relative To FRFQRB
+      these locations depend on me: HM
+    VD:
+      is lost
+      these locations depend on me: GKRDK
+    VFGMFQ:
+      is lost
+      is -121,-154 Relative To PJ
+      these locations depend on me: GWS
+    VFJ:
+      is at 13375,18128
+      these locations depend on me: WN
+    VFSBQ:
+      is at 13771,13087
+      these locations depend on me: KC
+    VGJHF:
+      is lost
+      these locations depend on me: GNKQRJ KTP SKQPS
+    VGTSJ:
+      is lost
+      these locations depend on me: CJHVJJ WSHB
+    VHJDF:
+      is lost
+      is 451,-142 Relative To JVR
+      these locations depend on me: NFNM
+    VHJVW:
+      is lost
+      these locations depend on me: GJ SPVDTS
+    VHV:
+      is lost
+      is -14,-160 Relative To TBB
+      these locations depend on me: FP
+    VJ:
+      is lost
+      these locations depend on me: SHWTC WBK
+    VJDHS:
+      is lost
+      these locations depend on me: CMQSB
+    VJHW:
+      is at 12804,18977
+      these locations depend on me: HT
+    VJSH:
+      is at 14109,14170
+      these locations depend on me: CSRRJ
+    VK:
+      is lost
+      these locations depend on me: BKS GS
+    VKCKHJ:
+      is lost
+      is Between RVKCJP and WT
+      these locations depend on me: TF
+    VKFTKM:
+      is lost
+      these locations depend on me: PDPSMB
+    VKJVBQ:
+      is lost
+      is Between CQQJQ and PDQRNG
+      these locations depend on me: VVND
+    VKWC:
+      is at 13863,15036
+      these locations depend on me: RNNSQJ
+    VM:
+      is at 13132,19033
+      these locations depend on me: THSTBK
+    VMG:
+      is lost
+      is Between MSQT and RR
+      these locations depend on me: WBCN
+    VMQFJF:
+      is lost
+      is Between NPKSP and PQTW
+      these locations depend on me: MDNDGC
+    VMQNPV:
+      is lost
+      is -59,-86 Relative To QHJH
+      these locations depend on me: QDKDV
+    VNVRQ:
+      is lost
+      is Between GB and PNPDDK
+      is 419,233 Relative To WB
+      no locations depend on me
+    VPBNC:
+      is at 14066,13275
+      no locations depend on me
+    VPC:
+      is lost
+      these locations depend on me: DDTTM PHS
+    VQMKWN:
+      is lost
+      is -85,-42 Relative To NTJJFK
+      these locations depend on me: RPH
+    VRJD:
+      is lost
+      these locations depend on me: KH PFSB
+    VRPRGS:
+      is lost
+      is -20,-62 Relative To DVPC
+      these locations depend on me: QSMPQ
+    VSW:
+      is lost
+      is Between FCN and NTJJFK
+      these locations depend on me: SSVDD
+    VT:
+      is lost
+      is -136,-121 Relative To FPTTP
+      is 296,0 Relative To MCSB
+      these locations depend on me: KK
+    VTCSK:
+      is lost
+      these locations depend on me: NWFKMG PTRTC
+    VTFNW:
+      is lost
+      these locations depend on me: MSQT RFKQT
+    VTKT:
+      is at 13540,13218
+      these locations depend on me: BNJCCG
+    VVCVNP:
+      is lost
+      is -409,-61 Relative To DDKQQ
+      is -71,12 Relative To DW
+      no locations depend on me
+    VVGCJ:
+      is at 12849,18278
+      these locations depend on me: JH
+    VVND:
+      is lost
+      is Between PTK and VKJVBQ
+      is Between PTK and RM
+      no locations depend on me
+    VVPVV:
+      is lost
+      is Between HSBPQB and RDBQG
+      is Between GWWGHV and JHTQWK
+      no locations depend on me
+    VVR:
+      is at 13749,13788
+      no locations depend on me
+    VWGW:
+      is lost
+      is -11,60 Relative To GHWPG
+      these locations depend on me: HSBPQB
+    VWJJK:
+      is lost
+      these locations depend on me: GWWGHV HF
+    VWNDK:
+      is lost
+      is -34,112 Relative To BCSMG
+      these locations depend on me: SJVHTP
+    W:
+      is at 13592,18321
+      these locations depend on me: RK
+    WB:
+      is lost
+      is -87,-74 Relative To PS
+      these locations depend on me: VNVRQ
+    WBCN:
+      is lost
+      is 39,6 Relative To TKK
+      is Between KNVDH and VMG
+      no locations depend on me
+    WBCPWT:
+      is lost
+      is Between CMGDPF and FBQKWV
+      these locations depend on me: TCSHC
+    WBFNNK:
+      is lost
+      is -50,230 Relative To BT
+      no locations depend on me
+    WBK:
+      is lost
+      is Between QKBQ and VJ
+      is Between MGPH and QKBQ
+      no locations depend on me
+    WBS:
+      is lost
+      is 161,-205 Relative To PTQJWM
+      these locations depend on me: JWSS
+    WBSF:
+      is lost
+      is 92,194 Relative To DR
+      these locations depend on me: BBVQCN QT
+    WC:
+      is lost
+      is -145,-184 Relative To NTWC
+      these locations depend on me: TGJTQH
+    WCNWD:
+      is lost
+      these locations depend on me: FQFM
+    WCPBJP:
+      is lost
+      is -166,258 Relative To WTNBVB
+      these locations depend on me: BJQ
+    WDCMW:
+      is at 12750,18515
+      these locations depend on me: SNQKN
+    WDJ:
+      is lost
+      these locations depend on me: MF WDKTF
+    WDKTF:
+      is lost
+      is Between FWT and WDJ
+      these locations depend on me: CMQSB
+    WDNSR:
+      is at 12341,18425
+      these locations depend on me: TWSMT
+    WF:
+      is at 14082,13789
+      no locations depend on me
+    WFDJ:
+      is lost
+      is -187,-165 Relative To BJ
+      is 95,-88 Relative To NVH
+      these locations depend on me: RS
+    WFJ:
+      is lost
+      these locations depend on me: DV RPQSGT
+    WFR:
+      is lost
+      these locations depend on me: FHSS WQMPWD
+    WFWQFQ:
+      is lost
+      is 65,-111 Relative To DCFB
+      is 65,-111 Relative To KWGR
+      no locations depend on me
+    WG:
+      is lost
+      is -151,0 Relative To QDWKJM
+      these locations depend on me: DWRCHR
+    WGRQN:
+      is lost
+      is 67,155 Relative To FBQKWV
+      these locations depend on me: MKWT
+    WGT:
+      is lost
+      these locations depend on me: DBNGGS SPGGPN
+    WHFH:
+      is lost
+      these locations depend on me: DCTDHT DG
+    WHH:
+      is lost
+      is Between SV and WWNSGS
+      these locations depend on me: JGHBJR
+    WHKDBS:
+      is lost
+      these locations depend on me: JWSS RNTDNC
+    WHMCF:
+      is at 12900,19050
+      these locations depend on me: TWCHCD
+    WJMK:
+      is lost
+      these locations depend on me: HB QVP
+    WJWW:
+      is lost
+      is 34,40 Relative To RVCS
+      is Between KHRRG and MKVB
+      these locations depend on me: KBMKP
+    WKGTH:
+      is lost
+      is Between BBDTK and DCTDHT
+      no locations depend on me
+    WKGVT:
+      is lost
+      these locations depend on me: DVC V
+    WKHTF:
+      is lost
+      is 72,-62 Relative To GKHC
+      these locations depend on me: QR
+    WKMQFV:
+      is lost
+      is 35,33 Relative To RNW
+      these locations depend on me: GKHC
+    WMDB:
+      is lost
+      is -69,47 Relative To DBHP
+      is -69,47 Relative To RPRPP
+      no locations depend on me
+    WMQR:
+      is at 14967,14088
+      these locations depend on me: KVBR
+    WMWJJ:
+      is lost
+      these locations depend on me: SKFTM
+    WN:
+      is at 13677,17981
+      these locations depend on me: TVB
+    WQBW:
+      is at 13125,18044
+      these locations depend on me: BBJR
+    WQG:
+      is lost
+      these locations depend on me: JHH
+    WQKB:
+      is at 14101,13500
+      no locations depend on me
+    WQMPWD:
+      is lost
+      is Between BJD and WFR
+      these locations depend on me: QJFGDW
+    WQMQ:
+      is at 13510,18718
+      these locations depend on me: RVGF
+    WR:
+      is lost
+      these locations depend on me: FJJTVR FPP
+    WRSBC:
+      is lost
+      is 170,-46 Relative To MRNKBF
+      these locations depend on me: JG
+    WRSGD:
+      is lost
+      these locations depend on me: JK RRJ
+    WRSNB:
+      is lost
+      is Between GHFJM and QWWNMT
+      these locations depend on me: NFNM QSDPD
+    WRSS:
+      is lost
+      these locations depend on me: FMWJ VVR
+    WS:
+      is at 12902,18237
+      these locations depend on me: NB
+    WSCN:
+      is lost
+      is 82,-231 Relative To WWSWQ
+      these locations depend on me: JM
+    WSCT:
+      is lost
+      is -100,-279 Relative To JGW
+      is -100,-279 Relative To GG
+      no locations depend on me
+    WSDDV:
+      is lost
+      is 151,0 Relative To CJKS
+      these locations depend on me: JSM
+    WSGQFP:
+      is at 13036,18571
+      these locations depend on me: SNQKN
+    WSHB:
+      is lost
+      is -130,-7 Relative To VGTSJ
+      these locations depend on me: NJ
+    WSMWK:
+      is lost
+      these locations depend on me: BJD NMPHGB
+    WSNR:
+      is lost
+      is -122,111 Relative To SGQ
+      these locations depend on me: RRBD
+    WSR:
+      is lost
+      these locations depend on me: CVQBMK GPHTRT KQT
+    WT:
+      is lost
+      these locations depend on me: FWHF VKCKHJ
+    WTD:
+      is lost
+      is Between CJG and TJC
+      is Between CJG and JTF
+      no locations depend on me
+    WTNBVB:
+      is lost
+      these locations depend on me: CDV WCPBJP
+    WTNQP:
+      is lost
+      these locations depend on me: GG MKVB
+    WV:
+      is lost
+      these locations depend on me: CQR TDRNG
+    WVG:
+      is lost
+      is 73,221 Relative To PJRR
+      these locations depend on me: BFRTGH SKFTM
+    WVMKDG:
+      is at 12340,18285
+      these locations depend on me: KB
+    WVQVFB:
+      is lost
+      these locations depend on me: DHK MTF
+    WW:
+      is lost
+      is 119,-199 Relative To DGTHPH
+      no locations depend on me
+    WWDHKS:
+      is lost
+      is -237,41 Relative To HW
+      these locations depend on me: GC
+    WWKJP:
+      is lost
+      these locations depend on me: P RVKCJP
+    WWNSGS:
+      is lost
+      these locations depend on me: HRKR SSGM WHH
+    WWRB:
+      is lost
+      is -170,-114 Relative To NM
+      these locations depend on me: JG
+    WWSWQ:
+      is lost
+      these locations depend on me: CBCQ WSCN
+    X:
+      is lost
+      these locations depend on me: JHH
   Location of SHOVEL is 13048,18671

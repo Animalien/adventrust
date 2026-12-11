@@ -1,0 +1,99 @@
+    X:
+      is lost
+      these locations depend on me: JHH
+
+====================================
+
+*   JHH:
+      is lost
+      is Between HNJ and WQG
+      is Between WQG and X
+      no locations depend on me
+
+*   HNJ:
+      is lost
+      these locations depend on me: JHH MTF PKGK
+    WQG:
+      is lost
+      these locations depend on me: JHH
+
+    MTF:
+      is lost
+      is Between HKK and HNJ
+      is -152,145 Relative To WVQVFB
+      these locations depend on me: GNKQRJ
+*   PKGK:
+      is lost
+      is 56,-23 Relative To NCDJSR
+      is 205,-343 Relative To HNJ
+      no locations depend on me
+
+    HKK:
+      is lost
+      these locations depend on me: MTF
+    WVQVFB:
+      is lost
+      these locations depend on me: DHK MTF
+    GNKQRJ:
+      is lost
+      is Between MTF and VGJHF
+      is 54,73 Relative To FHD
+      these locations depend on me: TGWJ
+
+    DHK:
+      is at 14999,13649
+      no locations depend on me
+*   NCDJSR:
+      is lost
+      these locations depend on me: D PKGK
+
+*   D:		what if at 10501,13717?
+      is lost
+      is Between JDDDC and MFB
+      is 56,-23 Relative To NCDJSR
+      no locations depend on me
+
+====================================
+
+    CDC:
+      is lost
+      is 121,-35 Relative To RGBP
+      is 121,-35 Relative To MFB
+      no locations depend on me
+    CQB:
+      is lost
+      these locations depend on me: CT JDDDC
+    CT:
+      is lost
+      is Between CQB and NG
+      is Between NG and SM
+      no locations depend on me
+    FHD:
+      is lost
+      these locations depend on me: GNKQRJ
+    JDDDC:
+      is lost
+      is 261,-186 Relative To CQB
+      these locations depend on me: D
+    MFB:
+      is lost
+      these locations depend on me: CDC D
+    NCNWGB:
+      is lost
+      is Between DCWFHB and JGQKTG
+      these locations depend on me: RGBP V
+    NG:
+      is lost
+      these locations depend on me: CT
+    RGBP:
+      is lost
+      is Between NCNWGB and TWVJ
+      these locations depend on me: CDC
+    TGWJ:
+      is lost
+      is Between GNKQRJ and SNR
+      is -285,177 Relative To PKC
+      no locations depend on me
+    VGJHF:
+      is lost
+      these locations depend on me: GNKQRJ KTP SKQPS
